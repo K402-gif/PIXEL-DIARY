@@ -1,6 +1,195 @@
 {
- "generatedAt": "2026-11-29T05:06:33.077Z",
+ "generatedAt": "2026-11-29T14:54:45.651Z",
  "items": [
+  {
+   "title": "Before creating Mass Effect 2, a BioWare dev says he was told to play Gears of War and Call of Duty",
+   "url": "https://www.gamesradar.com/games/mass-effect/before-creating-mass-effect-2-a-bioware-dev-says-he-was-told-to-play-gears-of-war-and-call-of-duty/",
+   "date": "2026-11-29T14:14:56.000Z",
+   "text": "\"We wanted to make sure that you were moving.\"",
+   "source": "GamesRadar",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "Feature: 12 Particularly Useful GTA 6 Tips The Game Hardly Tells You About",
+   "url": "https://www.purexbox.com/features/12-particularly-useful-gta-6-tips-the-game-hardly-tells-you-about",
+   "date": "2026-11-29T14:00:00.000Z",
+   "text": "Quality-of-life features to make your experience better! You've probably figured out by now that as much as GTA 6 does a good job at helping you understand how to control the game and progre",
+   "source": "Pure Xbox",
+   "platform": "Xbox",
+   "topic": "news"
+  },
+  {
+   "title": "Titanfall 2 kicked off the live-service genre even if it didnt mean to",
+   "url": "https://www.gamesradar.com/games/adventure/titanfall-2-kicked-off-the-live-service-genre-even-if-it-didnt-mean-to/",
+   "date": "2026-11-29T14:00:00.000Z",
+   "text": "The rise and Titanic fall of the live-service game that wasn't",
+   "source": "GamesRadar",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "John Romero is thrilled by what id Software is currently doing with Doom, but he'd like to see Quake get some love too: 'That's a really good IP. You don't want to throw it away.'",
+   "url": "https://www.pcgamer.com/games/fps/john-romero-is-thrilled-by-what-id-software-is-currently-doing-with-doom-but-hed-like-to-see-quake-get-some-love-too-thats-a-really-good-ip-you-dont-want-to-throw-it-away/",
+   "date": "2026-11-29T13:43:47.000Z",
+   "text": "\"It does have a design that is different from other games.\"",
+   "source": "PC Gamer",
+   "platform": "PC",
+   "topic": "news"
+  },
+  {
+   "title": "Grand Theft Auto 6 is what happens when fidelity becomes game design",
+   "url": "https://www.eurogamer.net/gta-6-fidelity-design-beauty",
+   "date": "2026-11-29T13:05:50.000Z",
+   "text": "I'll be honest: I am a bit of a fidelity hater. Or at least I've come to hate how much people have seemed to care about it. Too often, I thought, the word \"beautiful\" had been conflated with",
+   "source": "Eurogamer",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "As Obsidian works on Fallout again, Bethesda boss says \"nobody's forcing anybody to build anything\"",
+   "url": "https://www.gamesradar.com/games/fallout/as-obsidian-works-on-a-fallout-new-vegas-follow-up-bethesda-president-says-nobodys-forcing-anybody-to-make-games-they-dont-want-to/",
+   "date": "2026-11-29T13:02:55.000Z",
+   "text": "Big changes",
+   "source": "GamesRadar",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "Feature: \"Great Games Get Buried All The Time\" - Will Mouse Work Dev’s Switch 2 Gamble Pay Off?",
+   "url": "https://www.nintendolife.com/features/great-games-get-buried-all-the-time-will-mouse-work-devs-switch-2-gamble-pay-off",
+   "date": "2026-11-29T13:00:00.000Z",
+   "text": "\"Great games get buried all the time\". From the minute that the Switch 2 was officially revealed, a game like Mouse Work felt like a no-brainer. This is a Mouse Mode-focused minigame adventu",
+   "source": "Nintendo Life",
+   "platform": "Nintendo",
+   "topic": "news"
+  },
+  {
+   "title": "Cyber Monday GTA 6 deals LIVE: Here's how to save money on the game, controllers, headsets, and more",
+   "url": "https://www.gamesradar.com/live/news/cyber-monday-gta-6-deals-live/",
+   "date": "2026-11-29T12:47:55.000Z",
+   "text": "I'm keeping track of all the best Cyber Monday GTA 6 deals, from game discounts to controllers, headsets, chairs, and more.",
+   "source": "GamesRadar",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "Subnautica 2's first major update surfaces next week, bringing a hulking mech suit and a new region that's home to the survival sim's scariest creature",
+   "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/",
+   "date": "2026-11-29T12:40:06.000Z",
+   "text": "Tar Trek will transport players to the sequel's inky depths.",
+   "source": "PC Gamer",
+   "platform": "PC",
+   "topic": "news"
+  },
+  {
+   "title": "I've found the 5 best Cyber Monday Nintendo Switch 2 deals live this weekend",
+   "url": "https://www.gamesradar.com/live/news/5-best-cyber-monday-nintendo-switch-2-deals-live-2026/",
+   "date": "2026-11-29T12:39:50.000Z",
+   "text": "Cyber Monday Nintendo Switch 2 deals are here, and I've found the 5 biggest discounts across bundles, games, and more.",
+   "source": "GamesRadar",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "The Elder Scrolls 6: Sentinel is progressing \"at a really good clip,\" Todd Howard says",
+   "url": "https://www.gamesradar.com/games/the-elder-scrolls/the-elder-scrolls-6-sentinel-is-progressing-at-a-really-good-clip-todd-howard-says-weve-known-for-a-very-very-very-long-time-that-its-hammerfell/",
+   "date": "2026-11-29T12:09:44.000Z",
+   "text": "Slow and steady",
+   "source": "GamesRadar",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "Eight Xbox Delistings & Server Closures Are Planned For December 2026",
+   "url": "https://www.purexbox.com/news/2026/11/eight-xbox-delistings-and-server-closures-are-planned-for-december-2026",
+   "date": "2026-11-29T12:00:00.000Z",
+   "text": "Everything affected in the final month of the year. Welcome to our final roundup of Xbox delistings and server shutdowns for this year! We usually do separate articles for each, but given th",
+   "source": "Pure Xbox",
+   "platform": "Xbox",
+   "topic": "news"
+  },
+  {
+   "title": "Cyber Monday PS5 deals LIVE: I've found 5 deals every PlayStation owner should know about",
+   "url": "https://www.gamesradar.com/live/news/the-best-cyber-monday-ps5-deals-live-2026/",
+   "date": "2026-11-29T11:45:42.000Z",
+   "text": "I've found 5 Cyber Monday PS5 deals every PlayStation gamer ought to know about, and I'm updating you live with other deals worth buying while they're around.",
+   "source": "GamesRadar",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "YouTuber sued by MindsEye developer Build a Rocket Boy says he'll likely lose his home even if he wins",
+   "url": "https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home",
+   "date": "2026-11-29T11:43:10.000Z",
+   "text": "A YouTuber being sued by MindsEye developer Build a Rocket Boy (BARB) says he is likely to lose his home, even if he wins the case. Read more",
+   "source": "Eurogamer",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "Cyber Monday retro deals are live: we're tracking the best discounts on retro gaming, vinyl, wired headphones and more",
+   "url": "https://www.gamesradar.com/live/news/cyber-monday-retro-deals-live-2026/",
+   "date": "2026-11-29T11:40:23.000Z",
+   "text": "Cyber Monday retro deals are hitting the airwaves today, with continued record-low prices on retro gaming, vinyl, cameras, wired headphones and more.",
+   "source": "GamesRadar",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "Rockstar \"completely rewrote the vehicle simulation for every vehicle type\" in GTA 6",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-completely-rewrote-the-vehicle-simulation-for-every-vehicle-type-in-gta-6-all-to-make-things-even-more-realistic/",
+   "date": "2026-11-29T11:03:25.000Z",
+   "text": "\"We can get a higher-fidelity experience because of this\"",
+   "source": "GamesRadar",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
+   "date": "2026-11-29T10:49:23.000Z",
+   "text": "\"We made three versions for all item interactions\".",
+   "source": "PC Gamer",
+   "platform": "PC",
+   "topic": "news"
+  },
+  {
+   "title": "Poll: Which Kirby: Canvas Curse Box Art Is The Best?",
+   "url": "https://www.nintendolife.com/features/poll-which-kirby-canvas-curse-box-art-is-the-best",
+   "date": "2026-11-29T10:00:00.000Z",
+   "text": "By the power of paintbrush. We are back with another edition of Box Art Brawl ! Last time it was Mario & Luigi: Superstar Saga in the spotlight, with a good old battle of East vs West. We th",
+   "source": "Nintendo Life",
+   "platform": "Nintendo",
+   "topic": "news"
+  },
+  {
+   "title": "The Eminence In Shadow: Phantom Echoes Brings Anime Roguelite Action To Switch 2 In 2027",
+   "url": "https://www.nintendolife.com/news/2026/11/the-eminence-in-shadow-phantom-echoes-brings-anime-roguelite-action-to-switch-2-in-2027",
+   "date": "2026-11-29T07:30:00.000Z",
+   "text": "Pre-orders are now live. Team Caravan's upcoming roguelite action title, The Eminence In Shadow: Phantom Echoes , will be arriving for the Switch 2 and other platforms on 13th May 2027 . Pub",
+   "source": "Nintendo Life",
+   "platform": "Nintendo",
+   "topic": "news"
+  },
+  {
+   "title": "Enterprise Esports beat GIANTX 2-1 to knock British-based side out of VCT EMEA qualifier",
+   "url": "https://esportsinsider.com/2026/11/enterprise-esports-edge-giantx-in-three-maps-to-end-losing-run-in-europe-qualifier",
+   "date": "2026-11-29T07:11:56.000Z",
+   "text": "Enterprise Esports beat GIANTX in three maps in round four of the VCT EMEA Kickoff: Europe - Qualifier 2027 Swiss Stage. The result handed GIANTX a third defeat and its exit, and it sets up ",
+   "source": "Esports Insider",
+   "platform": "General",
+   "topic": "esports"
+  },
+  {
+   "title": "Rayman Legends Retold Reveals Rabbids Outfit Exclusive To Switch 2",
+   "url": "https://www.nintendolife.com/news/2026/11/rayman-legends-retold-reveals-rabbids-outfit-exclusive-to-switch-2",
+   "date": "2026-11-29T05:35:00.000Z",
+   "text": "Update: Ubisoft explains absence of \"Mario and Luigi\" costumes. : Rayman Legends Retold arrives this December and you'll be able to dress him up in all sorts of costumes. We've already got a",
+   "source": "Nintendo Life",
+   "platform": "Nintendo",
+   "topic": "news"
+  },
   {
    "title": "Rayman 2 And 3 Revivals Could Happen, But Nothing Is Planned Right Now",
    "url": "https://www.nintendolife.com/news/2026/11/rayman-2-and-3-revivals-could-happen-but-nothing-is-planned-right-now",
@@ -290,19 +479,19 @@
    "topic": "news"
   },
   {
-   "title": "Despite not being a direct adaptation, director of Netflix's Assassin's Creed series says it's \"very much in the lore\" of the game",
-   "url": "https://www.gamesradar.com/entertainment/live-action-shows/despite-not-being-a-direct-adaptation-director-of-netflixs-assassins-creed-series-says-its-very-much-in-the-lore-of-the-game/",
+   "title": "\"It was by far, the toughest thing I've done\": Denis Villeneuve shares his decades-long dream of bringing Dune to screen",
+   "url": "https://www.gamesradar.com/entertainment/sci-fi-movies/dune-part-one-making-of-denis-villeneuve-timothee-chalamet/",
    "date": "2026-11-28T10:00:00.000Z",
-   "text": "Exclusive: Assassin's Creed director Stefan Schwartz gives an update on the Netflix series",
+   "text": "Head back to 2021 to read our epic cover feature on Dune, featuring interviews with the cast and director Denis Villeneuve",
    "source": "GamesRadar",
    "platform": "General",
    "topic": "news"
   },
   {
-   "title": "\"It was by far, the toughest thing I've done\": Denis Villeneuve shares his decades-long dream of bringing Dune to screen",
-   "url": "https://www.gamesradar.com/entertainment/sci-fi-movies/dune-part-one-making-of-denis-villeneuve-timothee-chalamet/",
+   "title": "Despite not being a direct adaptation, director of Netflix's Assassin's Creed series says it's \"very much in the lore\" of the game",
+   "url": "https://www.gamesradar.com/entertainment/live-action-shows/despite-not-being-a-direct-adaptation-director-of-netflixs-assassins-creed-series-says-its-very-much-in-the-lore-of-the-game/",
    "date": "2026-11-28T10:00:00.000Z",
-   "text": "Head back to 2021 to read our epic cover feature on Dune, featuring interviews with the cast and director Denis Villeneuve",
+   "text": "Exclusive: Assassin's Creed director Stefan Schwartz gives an update on the Netflix series",
    "source": "GamesRadar",
    "platform": "General",
    "topic": "news"
@@ -470,29 +659,11 @@
    "topic": "news"
   },
   {
-   "title": "Steam's highest-rated new survival game looks like Rain World's equally evil cousin",
-   "url": "https://www.gamesradar.com/games/survival/steams-highest-rated-new-survival-game-looks-like-rain-worlds-equally-evil-cousin-98-percent-positive-reviews-on-a-hardcore-cave-diving-simulator/",
-   "date": "2026-11-27T20:05:57.000Z",
-   "text": "Casualties Unknown will kill you in a hundred different ways and you'll like it, according to Steam reviews",
-   "source": "GamesRadar",
-   "platform": "General",
-   "topic": "news"
-  },
-  {
    "title": "Digital Extremes says Warframe's imminent Tau update is practically big enough to be a sequel as it reveals new details, including dog walking",
    "url": "https://www.eurogamer.net/warframe-tau-dev-stream-december-9th",
    "date": "2026-11-27T20:00:00.000Z",
    "text": "Warframe 's latest devstream has just gone live, revealing more about the new Tau solar system players will be able to explore as part of December's \"massive\" new update, which arrives on 9t",
    "source": "Eurogamer",
-   "platform": "General",
-   "topic": "news"
-  },
-  {
-   "title": "This Black Friday VPN deal gets you extra tools at no extra price",
-   "url": "https://www.gamesradar.com/hardware/tech/surfsharks-black-friday-deal-makes-its-advanced-tier-as-cheap-as-its-standard-tier/",
-   "date": "2026-11-27T19:54:56.000Z",
-   "text": "Surfshark is offering a discount until Cyber Monday, in which its advanced One tier is reduced to the price of its budget Starter plan.",
-   "source": "GamesRadar",
    "platform": "General",
    "topic": "news"
   },
@@ -524,30 +695,12 @@
    "topic": "news"
   },
   {
-   "title": "Reports of AI psychosis at Ubisoft are actually good news to Epic CEO Tim Sweeney",
-   "url": "https://www.gamesradar.com/games/reports-of-ai-psychosis-at-ubisoft-are-good-news-to-epic-ceo-tim-sweeney-who-says-the-future-of-french-game-development-is-at-stake-as-if-clair-obscur-expedition-33-never-happened/",
-   "date": "2026-11-27T18:40:08.000Z",
-   "text": "Evil Empire, Motion Twin, The Game Bakers, Arkane, never heard of 'em",
-   "source": "GamesRadar",
-   "platform": "General",
-   "topic": "news"
-  },
-  {
    "title": "Good coffee is one of our last comforts in a cruel universe, which is why I'm tempted by this Black Friday coffee grinder deal",
    "url": "https://www.pcgamer.com/hardware/good-coffee-is-one-of-our-last-comforts-in-a-cruel-universe-which-is-why-im-tempted-by-this-black-friday-coffee-grinder-deal/",
    "date": "2026-11-27T18:23:33.000Z",
    "text": "The PC in PC Gamer stands for \"pourover coffee.\"",
    "source": "PC Gamer",
    "platform": "PC",
-   "topic": "news"
-  },
-  {
-   "title": "25 things you probably missed in GTA 6",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-things-you-missed/",
-   "date": "2026-11-27T18:12:39.000Z",
-   "text": "There are plenty of extra controls and hidden mechanics in GTA 6 that aren't made clear, so let us bring you up to speed",
-   "source": "GamesRadar",
-   "platform": "General",
    "topic": "news"
   },
   {
@@ -575,51 +728,6 @@
    "text": "Support us with 10% off. Tis the season for Black Friday deals and we've got a couple of our own to offer to you. We hope that you are already aware that Nintendo Life relies on advertising ",
    "source": "Nintendo Life",
    "platform": "Nintendo",
-   "topic": "news"
-  },
-  {
-   "title": "Quote of the Day from CEO behind friendslop hits Peak and Content Warning: \"Losing is terrible\"",
-   "url": "https://www.gamesradar.com/games/co-op/quote-of-the-day-from-ceo-behind-friendslop-hits-peak-and-content-warning-losing-is-terrible/",
-   "date": "2026-11-27T18:00:00.000Z",
-   "text": "My goodness, why didn't I think of that?",
-   "source": "GamesRadar",
-   "platform": "General",
-   "topic": "news"
-  },
-  {
-   "title": "BioWare RPGs were \"just an afterthought\" to EA, which really wanted The Old Republic, producer says",
-   "url": "https://www.gamesradar.com/games/mmo/biowares-rpgs-were-just-an-afterthought-to-ea-which-wanted-star-wars-the-old-republic-and-hated-it-for-failing-to-deliver-world-of-warcraft-numbers-dragon-age-producer-says/",
-   "date": "2026-11-27T17:52:01.000Z",
-   "text": "BioWare \"basically had no money left\" before it was sold to private equity and then EA",
-   "source": "GamesRadar",
-   "platform": "General",
-   "topic": "news"
-  },
-  {
-   "title": "EA's Iron Man game may finally resurface at The Game Awards, internet sleuths think",
-   "url": "https://www.gamesradar.com/games/action/eas-iron-man-game-may-finally-resurface-at-the-game-awards-after-4-years-of-silence-internet-sleuths-believe/",
-   "date": "2026-11-27T17:39:13.000Z",
-   "text": "Motive Studio's been working on the release since 2022",
-   "source": "GamesRadar",
-   "platform": "General",
-   "topic": "news"
-  },
-  {
-   "title": "GTA 6 Lucia actor \"dedicated almost a decade\" to bringing Rockstar's new protagonist to life",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-lucia-actor-dedicated-almost-a-decade-to-bringing-rockstars-new-protagonist-to-life-and-its-been-a-whirlwind-for-her-since-launch/",
-   "date": "2026-11-27T17:36:04.000Z",
-   "text": "\"I am beyond grateful\"",
-   "source": "GamesRadar",
-   "platform": "General",
-   "topic": "news"
-  },
-  {
-   "title": "GTA 6 sales estimates place it as the 13th best-selling game ever",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-sales-estimates-place-it-above-cyberpunk-2077-the-sims-and-the-first-pokemon-games-as-the-13th-best-selling-game-ever/",
-   "date": "2026-11-27T17:17:46.000Z",
-   "text": "53 million puts it above any Call of Duty game",
-   "source": "GamesRadar",
-   "platform": "General",
    "topic": "news"
   },
   {
@@ -875,39 +983,12 @@
    "topic": "news"
   },
   {
-   "title": "Witcher 3 Remastered patch has lighting fixes, sign nerfs, and gets rid of a nasty werewolf bug",
-   "url": "https://www.pcgamer.com/games/the-witcher/witcher-3-remastered-patch-has-lighting-fixes-sign-nerfs-and-gets-rid-of-a-nasty-werewolf-bug/",
-   "date": "2026-11-27T04:27:55.000Z",
-   "text": "Turns out they weren't meant to be that hard to kill after all.",
-   "source": "PC Gamer",
-   "platform": "PC",
-   "topic": "news"
-  },
-  {
    "title": "Square Enix Says Its Efforts Supporting Switch 2 Have Contributed To Its Strong Financial Results",
    "url": "https://www.nintendolife.com/news/2026/11/square-enix-says-its-efforts-supporting-switch-2-have-contributed-to-its-strong-financial-results",
    "date": "2026-11-27T02:55:00.000Z",
    "text": "It's one of the platform's biggest third-party supporters. Square Enix has been one of the biggest third-party supporters of the Nintendo Switch 2, and it seems it's already paying off. In t",
    "source": "Nintendo Life",
    "platform": "Nintendo",
-   "topic": "news"
-  },
-  {
-   "title": "Microsoft announces it's deprecating the Telnet client in Windows, giving me a sudden flashback to when I used to use Telnet",
-   "url": "https://www.pcgamer.com/software/windows/microsoft-announces-its-deprecating-the-telnet-client-in-windows-giving-me-a-sudden-flashback-to-when-i-used-to-use-telnet/",
-   "date": "2026-11-27T01:39:07.000Z",
-   "text": "Just think what you'll be able to do with those extra 156 KB they're freeing up.",
-   "source": "PC Gamer",
-   "platform": "PC",
-   "topic": "news"
-  },
-  {
-   "title": "Vermintide 2 mod tools get a public release, and the game's 90% off on Steam too",
-   "url": "https://www.pcgamer.com/games/fps/vermintide-2-mod-tools-get-a-public-release-and-the-games-90-percent-off-on-steam-too/",
-   "date": "2026-11-27T01:28:24.000Z",
-   "text": "Holy Sigmar, bless this ravaged body.",
-   "source": "PC Gamer",
-   "platform": "PC",
    "topic": "news"
   },
   {
@@ -1001,15 +1082,6 @@
    "topic": "news"
   },
   {
-   "title": "Here Are All The Games Coming To Switch eShop This Week (November 26)",
-   "url": "https://www.nintendolife.com/news/2026/11/here-are-all-the-games-coming-to-switch-eshop-this-week-november-26",
-   "date": "2026-11-26T17:30:00.000Z",
-   "text": "Wilds, Withered Worlds, Wind Monsters. It's time for North America's Nintendo Download Thanksgiving update and our Switch eShop round-up for November 26th . Monster Hunter Wilds may not have",
-   "source": "Nintendo Life",
-   "platform": "Nintendo",
-   "topic": "news"
-  },
-  {
    "title": "\"Where's the ding?!!\" - I asked the PowerWash Simulator 2 team what they thought of Jason's nozzle work in GTA 6",
    "url": "https://www.eurogamer.net/gta-6-powerwashing-powerwash-simultor-futurlab",
    "date": "2026-11-26T17:07:50.000Z",
@@ -1028,57 +1100,12 @@
    "topic": "news"
   },
   {
-   "title": "Japanese Charts: No Prizes For Guessing What Has Overtaken Zelda & Switch 2 This Week",
-   "url": "https://www.nintendolife.com/news/2026/11/japanese-charts-no-prizes-for-guessing-what-has-overtaken-zelda-and-switch-2-this-week",
-   "date": "2026-11-26T17:00:00.000Z",
-   "text": "Saria, not sorry. The latest Japanese charts are in from Famitsu , and in perhaps the least surprising debut in recent memory, Grand Theft Auto VI is a hit. Rockstar's code-in-a-box release ",
-   "source": "Nintendo Life",
-   "platform": "Nintendo",
-   "topic": "news"
-  },
-  {
-   "title": "GTA 6’s Physical Launch Has Been An Astronomical Success, Despite No Discs",
-   "url": "https://www.nintendolife.com/news/2026/11/gta-6s-physical-launch-has-been-an-astronomical-success-despite-no-discs",
-   "date": "2026-11-26T16:30:00.000Z",
-   "text": "The biggest physical launch since 2019. All eyes have been on the launch of GTA 6 this month, with the game's so-called physical launch being a particularly interesting litmus test for the f",
-   "source": "Nintendo Life",
-   "platform": "Nintendo",
-   "topic": "news"
-  },
-  {
-   "title": "Talking Point: Ocarina Of Time Revolutionised The 3D Swordfight, But How Does The Remake Hold Up In A Vintage Year For Clashing Blades?",
-   "url": "https://www.nintendolife.com/features/talking-point-ocarina-of-time-revolutionised-the-3d-swordfight-but-how-does-the-remake-hold-up-in-a-vintage-year-for-clashing-blades",
-   "date": "2026-11-26T16:00:00.000Z",
-   "text": "Finding the cutting edge of sword combat. Forget the hubbub around Grand Theft Auto . Big Walk ? Big deal. It’s all noise designed to distract us from 2026’s real legacy: that it’s been one ",
-   "source": "Nintendo Life",
-   "platform": "Nintendo",
-   "topic": "news"
-  },
-  {
-   "title": "GTA 6 reportedly sets massive livestreaming record, watched more in its first week than Elden Ring, Diablo 4, Valorant, and Lost Ark combined",
-   "url": "https://www.eurogamer.net/grand-theft-auto-6-first-week-hours-watched-record",
-   "date": "2026-11-26T15:32:20.000Z",
-   "text": "Grand Theft Auto 6 has broken another livestreaming record. After attracting more viewers across livestreaming platforms than any game ever on its launch day, Rockstar's open-world crime sim",
-   "source": "Eurogamer",
-   "platform": "General",
-   "topic": "news"
-  },
-  {
    "title": "Xbox Console Sales Get A Huge Boost In The UK, While GTA 6 Breaks Records For Physical Games",
    "url": "https://www.purexbox.com/news/2026/11/xbox-console-sales-get-a-huge-boost-in-the-uk-while-gta-6-breaks-records-for-physical-games",
    "date": "2026-11-26T15:30:00.000Z",
    "text": "Series X and S sales received their biggest jump since 2024. We've got some new data coming out about the UK games market in November 2026 today, and unsurprisingly, it's a market that's bee",
    "source": "Pure Xbox",
    "platform": "Xbox",
-   "topic": "news"
-  },
-  {
-   "title": "Rockstar Games employees vote against union recognition",
-   "url": "https://www.eurogamer.net/rockstar-games-employees-vote-against-union-recognition",
-   "date": "2026-11-26T15:29:00.000Z",
-   "text": "Rockstar Games employees have voted against official recognition of the Rockstar Game Workers Union, with 93.2 percent of staff participating in the vote. Read more",
-   "source": "Eurogamer",
-   "platform": "General",
    "topic": "news"
   },
   {
@@ -1163,24 +1190,6 @@
    "topic": "news"
   },
   {
-   "title": "Feature: Seven Improvements We’d Still Love To See In GTA 6",
-   "url": "https://www.purexbox.com/features/seven-improvements-wed-still-love-to-see-in-gta-6",
-   "date": "2026-11-25T15:30:00.000Z",
-   "text": "Grander Theft Auto. There's no two ways about it: GTA VI is a blummin' brilliant game, well worthy of its universally acclaimed 99 Metacritic score. But just because we gave it a 10/10 here ",
-   "source": "Pure Xbox",
-   "platform": "Xbox",
-   "topic": "news"
-  },
-  {
-   "title": "70+ Songs Now Confirmed For Stage Tour Ahead Of December Xbox Release",
-   "url": "https://www.purexbox.com/news/2026/11/70plus-songs-now-confirmed-for-stage-tour-ahead-of-december-xbox-release",
-   "date": "2026-11-25T14:30:00.000Z",
-   "text": "Including RHCP, Fall Out Boy, Metallica & more! We've got quite a few interesting Xbox releases still to come in December, and one of them that we've been keeping a close eye on is Stage Tou",
-   "source": "Pure Xbox",
-   "platform": "Xbox",
-   "topic": "news"
-  },
-  {
    "title": "Revenant XSpark recover from a map down to beat GOC and set up Kryon Esports rematch",
    "url": "https://esportsinsider.com/2026/11/revenant-xspark-come-back-against-goc-esports-to-set-up-kryon-esports-clash",
    "date": "2026-11-25T07:18:04.000Z",
@@ -1262,15 +1271,6 @@
    "topic": "esports"
   },
   {
-   "title": "Fnatic confirms Razork exit as Lospa’s SK Gaming move deepens 2027 rebuild",
-   "url": "https://esportsinsider.com/2026/11/fnatic-confirms-razork-exit-as-lospas-sk-gaming-move-deepens-2027-rebuild",
-   "date": "2026-11-19T08:28:25.000Z",
-   "text": "Fnatic has confirmed the departure of its longest-serving player, jungler Razork, who is set to join Team Heretics. With support Lospa also set to leave, the London club faces a near-total L",
-   "source": "Esports Insider",
-   "platform": "General",
-   "topic": "esports"
-  },
-  {
    "title": "Grand Theft Auto VI launches tomorrow, November 19",
    "url": "https://blog.playstation.com/2026/11/18/grand-theft-auto-vi-launches-tomorrow-november-19/",
    "date": "2026-11-18T16:00:23.000Z",
@@ -1332,6 +1332,28 @@
   },
   {
    "store": "Steam",
+   "title": "Grand Theft Auto V Enhanced",
+   "pct": 56,
+   "old": 44.99,
+   "price": 19.79,
+   "currency": "EUR",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+   "url": "https://store.steampowered.com/app/3240220/",
+   "ends": "2026-12-07T18:00:00.000Z"
+  },
+  {
+   "store": "Steam",
+   "title": "Baldur's Gate 3",
+   "pct": 30,
+   "old": 59.99,
+   "price": 41.99,
+   "currency": "EUR",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1777363040",
+   "url": "https://store.steampowered.com/app/1086940/",
+   "ends": "2026-11-30T18:00:00.000Z"
+  },
+  {
+   "store": "Steam",
    "title": "007 First Light",
    "pct": 50,
    "old": 69.99,
@@ -1354,39 +1376,6 @@
   },
   {
    "store": "Steam",
-   "title": "Grand Theft Auto V Enhanced",
-   "pct": 56,
-   "old": 44.99,
-   "price": 19.79,
-   "currency": "EUR",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
-   "url": "https://store.steampowered.com/app/3240220/",
-   "ends": "2026-12-07T18:00:00.000Z"
-  },
-  {
-   "store": "Steam",
-   "title": "SILENT HILL f",
-   "pct": 72,
-   "old": 69.99,
-   "price": 19.59,
-   "currency": "EUR",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/7e5d923ac622bd1775ebc9b5d4b5b0a24bf5ed40/header.jpg?t=1770169624",
-   "url": "https://store.steampowered.com/app/2947440/",
-   "ends": "2026-12-09T18:00:00.000Z"
-  },
-  {
-   "store": "Steam",
-   "title": "Baldur's Gate 3",
-   "pct": 30,
-   "old": 59.99,
-   "price": 41.99,
-   "currency": "EUR",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1777363040",
-   "url": "https://store.steampowered.com/app/1086940/",
-   "ends": "2026-11-30T18:00:00.000Z"
-  },
-  {
-   "store": "Steam",
    "title": "FINAL FANTASY VII REBIRTH",
    "pct": 85,
    "old": 49.99,
@@ -1398,17 +1387,6 @@
   },
   {
    "store": "Steam",
-   "title": "SILENT HILL 2 & SILENT HILL f Standard Dual Pack",
-   "pct": 65,
-   "old": 99.99,
-   "price": 34.99,
-   "currency": "EUR",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1412913/7a18bda5c6ec6a6a53a880ec4451349ab4da1bfe/header_ratio.jpg?t=1764007149",
-   "url": "https://store.steampowered.com/app/1412913/",
-   "ends": "2026-12-09T18:00:00.000Z"
-  },
-  {
-   "store": "Steam",
    "title": "Detroit: Become Human",
    "pct": 90,
    "old": 39.99,
@@ -1417,6 +1395,28 @@
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/header.jpg?t=1667468479",
    "url": "https://store.steampowered.com/app/1222140/",
    "ends": "2026-11-30T18:00:00.000Z"
+  },
+  {
+   "store": "Steam",
+   "title": "FINAL FANTASY VII REMAKE INTERGRADE",
+   "pct": 82,
+   "old": 39.99,
+   "price": 7.19,
+   "currency": "EUR",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462040/67aebedbdfc261278fc5e3cd45b519212ac0555a/header.jpg?t=1789446715",
+   "url": "https://store.steampowered.com/app/1462040/",
+   "ends": "2026-12-02T18:00:00.000Z"
+  },
+  {
+   "store": "Steam",
+   "title": "Crimson Desert Enhanced",
+   "pct": 20,
+   "old": 69.99,
+   "price": 55.99,
+   "currency": "EUR",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg?t=1795743151",
+   "url": "https://store.steampowered.com/app/3321460/",
+   "ends": "2026-11-30T08:00:00.000Z"
   }
  ],
  "epic": {
