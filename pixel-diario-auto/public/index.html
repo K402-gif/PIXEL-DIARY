@@ -3,14 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Noticias, lanzamientos, reseñas, eSports y ofertas de videojuegos, actualizadas varias veces al día.">
 <title>Pixel Diario · Noticias, reseñas, eSports y ofertas</title>
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Barlow:wght@400;500;600&family=Mountains+of+Christmas:wght@700&display=swap" rel="stylesheet">
 <style>
 :root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
---bg:#eef1f8;--panel:#fff;--ink:#0d1426;--muted:#4f5a75;--line:#cdd5e6;--amber:#a85f00;--cyan:#00718f;--on:#fff;
+--bg:#f6f1e7;--panel:#fff;--ink:#1c1a17;--muted:#5d5a52;--line:#e0d6c2;--amber:#b3202a;--cyan:#1d6b43;--gold:#a87400;--flake:#9ec5e8;--on:#fff;
 --d:"Chakra Petch","Segoe UI",sans-serif;--b:"Barlow","Segoe UI",system-ui,sans-serif}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0a0f1e;--panel:#121a30;--ink:#e8edf9;--muted:#98a3c2;--line:#26335a;--amber:#ffb020;--cyan:#33d6ff;--on:#0a0f1e}}
-:root[data-theme="dark"]{color-scheme:dark;--bg:#0a0f1e;--panel:#121a30;--ink:#e8edf9;--muted:#98a3c2;--line:#26335a;--amber:#ffb020;--cyan:#33d6ff;--on:#0a0f1e}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0b1f1a;--panel:#12302a;--ink:#f6efe3;--muted:#a9c4b8;--line:#24493f;--amber:#ff5d68;--cyan:#6fe3a0;--gold:#ffd166;--flake:#fff;--on:#1a0b0d}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0b1f1a;--panel:#12302a;--ink:#f6efe3;--muted:#a9c4b8;--line:#24493f;--amber:#ff5d68;--cyan:#6fe3a0;--gold:#ffd166;--flake:#fff;--on:#1a0b0d}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--b)}
 a{color:inherit}:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
@@ -44,15 +45,24 @@ summary{cursor:pointer;font:700 1.05rem/1.3 var(--d)}details.card p{margin-top:8
 .hero h1{font:700 clamp(1.8rem,5vw,3rem)/1.05 var(--d);margin:0 0 8px}.hero p{margin:0;color:var(--muted)}
 .count{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.count div{min-width:78px;padding:10px 14px;border:2px solid var(--line);text-align:center}
 .count b{display:block;font:700 2rem/1 var(--d);color:var(--amber);font-variant-numeric:tabular-nums}.count small{color:var(--muted)}
+.logo{font-family:"Mountains of Christmas",var(--d);font-size:2.1rem}
+.lights{height:16px;background:radial-gradient(circle at 10px 8px,var(--amber) 4px,transparent 5px),radial-gradient(circle at 30px 8px,var(--gold) 4px,transparent 5px),radial-gradient(circle at 50px 8px,var(--cyan) 4px,transparent 5px);background-size:60px 16px}
+h2::before{content:"❄ ";color:var(--cyan)}
+.hero{background:linear-gradient(135deg,var(--panel),var(--bg));border-left-color:var(--gold)}
+.card:nth-child(even){border-top-color:var(--cyan)}.card:nth-child(3n){border-top-color:var(--gold)}.card:hover{border-top-color:var(--gold)}
+#snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:5}
+#snow i{position:absolute;top:-12px;background:var(--flake);border-radius:50%;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(105vh)}}
+@media (prefers-reduced-motion:reduce){#snow{display:none}}
 footer{margin:48px 0 32px;color:var(--muted);font-size:.86rem}
 </style>
 </head>
-<body><div class="w">
-<header class="top"><p class="logo">PIXEL<span>DIARIO</span></p><input id="q" type="search" placeholder="Buscar" aria-label="Buscar"></header>
+<body><div class="lights" aria-hidden="true"></div><div id="snow" aria-hidden="true"></div><div class="w">
+<header class="top"><p class="logo">PIXEL<span>DIARIO</span> 🎄</p><input id="q" type="search" placeholder="Buscar" aria-label="Buscar"></header>
 <nav><a href="#noticias">Noticias</a><a href="#guias">Guías</a><a href="#resenas">Reseñas</a><a href="#esports">eSports</a><a href="#plataformas">Plataformas</a><a href="#ofertas">Ofertas</a></nav>
 <p class="notice" id="stamp">Cargando…</p>
 
-<section class="hero cut" aria-labelledby="ht"><h1 id="ht">GTA VI llega el 19 de noviembre</h1><p>Sale en PS5 y Xbox Series X|S.</p><div class="count" id="count"></div></section>
+<section class="hero cut" aria-labelledby="ht"><h1 id="ht">Navidad gamer 🎁</h1><p>Rebajas, regalos y estrenos para estas fiestas.</p><p class="meta" id="cdlabel" style="margin-top:12px">Cuenta atrás para Navidad</p><div class="count" id="count" style="margin-top:6px"></div></section>
 <h2 id="noticias">Últimas noticias</h2><div class="grid" id="news"></div>
 <h2 id="guias">Guías y análisis</h2><p class="lead">Textos propios basados en información pública. No son reseñas jugadas.</p><div class="grid" id="arts"></div>
 <h2 id="resenas">Reseñas</h2><p class="lead">Análisis publicados por medios especializados.</p><div class="grid" id="reviews"></div>
@@ -100,11 +110,12 @@ function render(){
  const e=D.epic;$("epic").innerHTML=[...e.now.map(x=>deal(x,1)),...e.soon.map(x=>deal(x,1))].join("")||`<p class="empty">Sin datos todavía.</p>`;
  $("steam").innerHTML=D.steam.map(x=>deal(x,0)).join("")||`<p class="empty">Sin datos todavía.</p>`;
 }
-function tick(){const ms=new Date(2026,10,19,0,0,0)-new Date();
- if(ms<=0){$("ht").textContent="GTA VI ya está disponible";$("count").innerHTML="";return}
+function tick(){const ms=new Date(2026,11,25,0,0,0)-new Date();
+ if(ms<=0){$("ht").textContent="¡Feliz Navidad! 🎄";$("cdlabel").hidden=true;$("count").innerHTML="";return}
  const s=Math.floor(ms/1000),v=[[Math.floor(s/86400),"días"],[Math.floor(s%86400/3600),"horas"],[Math.floor(s%3600/60),"min"],[s%60,"seg"]];
  $("count").innerHTML=v.map(x=>`<div><b>${String(x[0]).padStart(2,"0")}</b><small>${x[1]}</small></div>`).join("")}
 tick();setInterval(tick,1000);
+(()=>{if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;const sn=$("snow");for(let i=0;i<40;i++){const f=document.createElement("i"),z=2+Math.random()*4;f.style.cssText=`left:${Math.random()*100}%;width:${z}px;height:${z}px;animation-duration:${8+Math.random()*10}s;animation-delay:-${Math.random()*14}s;opacity:${.4+Math.random()*.5}`;sn.appendChild(f)}})();
 $("q").addEventListener("input",render);
 fetch("articulos.json").then(r=>r.json()).then(a=>{$("arts").innerHTML=a.map(x=>`<details class="card cut"><summary>${esc(x.title)}<br><span class="meta">${esc(x.tag)} · ${esc(x.date)}</span></summary>${x.body.map(p=>`<p>${esc(p)}</p>`).join("")}<p class="meta">Escrito con Claude a partir de fuentes públicas.</p></details>`).join("")}).catch(()=>{});
 if(NEWSLETTER_USER){$("sub").hidden=false;$("subf").action="https://buttondown.com/api/emails/embed-subscribe/"+NEWSLETTER_USER;$("subf").onsubmit=()=>window.open("https://buttondown.com/"+NEWSLETTER_USER,"popupwindow")}
