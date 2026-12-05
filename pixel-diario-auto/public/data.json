@@ -1,22 +1,544 @@
 {
- "generatedAt": "2026-12-04T12:32:37.718Z",
+ "generatedAt": "2026-12-05T00:31:49.653Z",
  "items": [
   {
-   "title": "The leaks are true: JoJo's Bizarre Adventure is taking another six-month break",
-   "url": "https://www.gamesradar.com/entertainment/anime-shows/the-leaks-are-true-jojos-bizarre-adventure-is-taking-another-six-month-break/",
-   "date": "2026-12-04T12:25:45.000Z",
-   "text": "Steel Ball Run will return next year",
+   "title": "Outliving BioWare, Star Wars: The Old Republic is getting another massive content update",
+   "url": "https://www.gamesradar.com/games/mmo/outliving-bioware-star-wars-the-old-republic-is-getting-another-massive-content-update-with-a-whole-new-planet-15-years-after-the-mmo-launched/",
+   "date": "2026-12-04T23:51:10.000Z",
+   "text": "BioWare is survived by its MMO",
    "source": "GamesRadar",
    "platform": "General",
    "topic": "news"
   },
   {
-   "title": "GTA 6 had to draw the line with realism to avoid \"boring\" features, says Rockstar boss",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-had-to-draw-the-line-with-realism-to-avoid-boring-features-says-rockstar-boss-were-not-going-to-go-up-to-the-cashier-and-pay/",
-   "date": "2026-12-04T12:25:16.000Z",
-   "text": "Moments of role-play have to feel \"additive,\" otherwise they \"would be an annoying level of realism\"",
+   "title": "Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years",
+   "url": "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/",
+   "date": "2026-12-04T23:38:18.000Z",
+   "text": "Stephen Gillett is taking over Twitch in January, and some users have concerns about where the company is headed.",
+   "source": "PC Gamer",
+   "platform": "PC",
+   "topic": "news"
+  },
+  {
+   "title": "Diablo 4 players are tracking the season 16 changes Blizzard didn't mention",
+   "url": "https://www.gamesradar.com/games/diablo/diablo-4-players-are-tracking-the-season-16-changes-blizzard-didnt-mention-like-mythics-dropping-way-more-consistently/",
+   "date": "2026-12-04T22:31:15.000Z",
+   "text": "Watch out for the Butcher the next time you're running the Pit",
    "source": "GamesRadar",
    "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "Square Enix hears your demands for more classic JRPGs: \"I see the many expectations\"",
+   "url": "https://www.gamesradar.com/games/jrpg/square-enix-hears-your-demands-for-more-classic-jrpgs-i-see-the-many-expectations-that-people-have-been-voicing/",
+   "date": "2026-12-04T22:14:25.000Z",
+   "text": "\"Octopath Traveler 3 reveal will literally make me cry,\" says one fan",
+   "source": "GamesRadar",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "PUBG creator's studio quietly filed for bankruptcy and ceased operations in August",
+   "url": "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/",
+   "date": "2026-12-04T22:13:26.000Z",
+   "text": "A government filing says PlayerUnknown Productions had been looking for new financial backers since early 2025, but had come up empty.",
+   "source": "PC Gamer",
+   "platform": "PC",
+   "topic": "news"
+  },
+  {
+   "title": "Nintendo planned to support state-sponsored gambling with online-enabled NES games",
+   "url": "https://www.gamesradar.com/games/nintendo-planned-to-support-state-sponsored-gambling-with-online-enabled-nes-games-that-let-you-do-lottery-drawings-at-usd1-a-pop/",
+   "date": "2026-12-04T21:51:49.000Z",
+   "text": "\"Local politicians quickly opposed the idea, arguing that this system would teach kids to gamble\"",
+   "source": "GamesRadar",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "More game devs are using gen AI compared to last year, but most think it has a \"negative\" impact",
+   "url": "https://www.gamesradar.com/games/more-game-devs-are-using-gen-ai-compared-to-last-year-but-survey-finds-most-still-think-it-has-a-negative-impact-on-the-industry/",
+   "date": "2026-12-04T21:22:42.000Z",
+   "text": "GDC report finds 40% of game devs are using AI in some way",
+   "source": "GamesRadar",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\"",
+   "url": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
+   "date": "2026-12-04T20:08:50.000Z",
+   "text": "Crusader Kings 3 's Silk and Silver update recently went live with some events that were written using AI, which sparked backlash from the acclaimed strategy game's playerbase. Game director",
+   "source": "Eurogamer",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "GTA 6 development archives will be preserved at the National Library of France",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-development-archives-will-be-preserved-at-the-national-library-of-france-alongside-historic-artifacts-from-the-most-famous-artists-of-all-time/",
+   "date": "2026-12-04T20:07:24.000Z",
+   "text": "Victor Hugo, Albert Camus, and Rockstar walk into a bar",
+   "source": "GamesRadar",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City",
+   "url": "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame",
+   "date": "2026-12-04T19:12:30.000Z",
+   "text": "GTA 6 players have managed to break into a map housing the crime fest's playable zombie minigame, and what they've found is an area that seems almost too detailed and too similar to Liberty ",
+   "source": "Eurogamer",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "Feature: 10 New Xbox Indie Games That Should Be On Your Radar In December 2026",
+   "url": "https://www.purexbox.com/features/10-new-xbox-indie-games-that-should-be-on-your-radar-in-december-2026",
+   "date": "2026-12-04T19:00:00.000Z",
+   "text": "Including a bunch of Game Pass titles! As things start to wind down in December, we thought we'd take a moment to spotlight 10 indie games that we reckon should be on your radar throughout t",
+   "source": "Pure Xbox",
+   "platform": "Xbox",
+   "topic": "news"
+  },
+  {
+   "title": "Darktide's design director was 'really scared' about adding a Meltagun, but it's now his 'favorite weapon we've ever made'",
+   "url": "https://www.pcgamer.com/games/fps/darktides-design-director-was-really-scared-about-adding-a-meltagun-but-its-now-his-favorite-weapon-weve-ever-made/",
+   "date": "2026-12-04T19:00:00.000Z",
+   "text": "\"There's a lot of responsibility to making a really good Meltagun.\"",
+   "source": "PC Gamer",
+   "platform": "PC",
+   "topic": "news"
+  },
+  {
+   "title": "Darktide's new Sisters of Battle class can whip teammates to make them fight harder: 'This is lifted straight from the tabletop game'",
+   "url": "https://www.pcgamer.com/games/fps/darktides-new-sisters-of-battle-class-can-whip-teammates-to-make-them-fight-harder-this-is-lifted-straight-from-the-tabletop-game/",
+   "date": "2026-12-04T19:00:00.000Z",
+   "text": "\"Allies hit by your Neural Whip are gently encouraged.\"",
+   "source": "PC Gamer",
+   "platform": "PC",
+   "topic": "news"
+  },
+  {
+   "title": "North Shore is a 'skating exploration game' that blends the wonder of childhood with the gothic horror of 19th century Canadian winters",
+   "url": "https://www.pcgamer.com/games/action/north-shore-is-a-skating-exploration-game-that-blends-the-wonder-of-childhood-with-the-gothic-horror-of-19th-century-canadian-winters/",
+   "date": "2026-12-04T18:34:37.000Z",
+   "text": "Revealed at the Devolver Direct 2026 showcase, North Shore promises \"authentic\" skating mechanics and a world filled with beauty, wonder, and danger.",
+   "source": "PC Gamer",
+   "platform": "PC",
+   "topic": "news"
+  },
+  {
+   "title": "Mass Effect and Dragon Age veteran: \"The transition from 2D to 3D was a tidal wave, a tsunami through the industry\"",
+   "url": "https://www.gamesradar.com/games/mass-effect/quote-of-the-day-by-mass-effect-and-dragon-age-veteran-the-transition-from-2d-to-3d-was-a-tidal-wave-a-tsunami-through-the-industry/",
+   "date": "2026-12-04T18:00:00.000Z",
+   "text": "Aaryn Flynn explains just how much changed for BioWare",
+   "source": "GamesRadar",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "A Marvel's Wolverine update expands the game's combat, adds permadeath, introduces a beefy boss rush trial, and much more",
+   "url": "https://www.eurogamer.net/marvels-wolverine-update-combat-permadeath-boss-rush",
+   "date": "2026-12-04T17:58:20.000Z",
+   "text": "The lukewarm and often divisive reaction to Marvel's Wolverine hasn't deterred developer Insomniac Games . A new update has now taken a few swipes at the game's combat and introduced several",
+   "source": "Eurogamer",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "Activision's new Halo game sounds like the classic FPS, with a single-player and co-op campaign",
+   "url": "https://www.gamesradar.com/games/halo/activisions-new-halo-game-sounds-like-the-classic-fps-with-single-player-and-co-op-alongside-vehicle-gameplay-and-the-original-combat-sandbox-according-to-job-listing/",
+   "date": "2026-12-04T17:51:58.000Z",
+   "text": "Developer Methodical had previously been working on \"open world survival scavenging and extraction multiplayer PvPvE games\"",
+   "source": "GamesRadar",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "Where to buy Kill Team: Armageddon",
+   "url": "https://www.gamesradar.com/tabletop-gaming/where-to-buy-kill-team-armageddon/",
+   "date": "2026-12-04T17:45:58.000Z",
+   "text": "It's going to be rough out there if you want to buy Kill Team: Armageddon, so I've rounded up all the stores where I'd check for stock.",
+   "source": "GamesRadar",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "How to tell which GTA 6 buildings you can enter for hidden loot and more",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-buildings-enter/",
+   "date": "2026-12-04T17:43:16.000Z",
+   "text": "There are over 1,000 enterable buildings in GTA 6, and this is how to identify them on the map",
+   "source": "GamesRadar",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "Marvel’s Wolverine now lets you turn off \"white environmental markings\" reopening the pant debate",
+   "url": "https://www.gamesradar.com/games/action/marvels-wolverine-adds-an-option-to-turn-off-white-environmental-markings-as-the-great-paint-debate-continues/",
+   "date": "2026-12-04T17:33:15.000Z",
+   "text": "There's a new roguelike mode too",
+   "source": "GamesRadar",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "Fallout: New Vegas lead confirms Obsidian cut post-game exploration plans",
+   "url": "https://www.gamesradar.com/games/fallout/fallout-new-vegas-lead-confirms-obsidian-cut-post-game-exploration-plans-we-just-didnt-have-the-time/",
+   "date": "2026-12-04T17:32:25.000Z",
+   "text": "This was \"before much, if any, actual in-engine work was done on it,\" says Josh Sawyer",
+   "source": "GamesRadar",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "1997’s Broken Sword 2: The Smoking Mirror Is Getting ’Reforged’ For Xbox In January",
+   "url": "https://www.purexbox.com/news/2026/12/1997s-broken-sword-2-the-smoking-mirror-is-getting-reforged-for-xbox-in-january",
+   "date": "2026-12-04T17:30:00.000Z",
+   "text": "\"A faithful reimagining of the second game\". It was just over 12 months ago that Broken Sword - Shadow of the Templars: Reforged was released for Xbox One, Xbox Series X and Series S, so it ",
+   "source": "Pure Xbox",
+   "platform": "Xbox",
+   "topic": "news"
+  },
+  {
+   "title": "TriggerKey is an odd yet original way to make your mechanical keyboard faster",
+   "url": "https://www.pcgamer.com/hardware/gaming-keyboards/triggerkey-is-an-odd-yet-original-way-to-make-your-mechanical-keyboard-faster/",
+   "date": "2026-12-04T17:29:48.000Z",
+   "text": "Adjustable actuation on a mechanical keyboard...",
+   "source": "PC Gamer",
+   "platform": "PC",
+   "topic": "news"
+  },
+  {
+   "title": "34% of devs laid off in the past 2 years, GDC survey finds, over 80% \"concerned\" about their future",
+   "url": "https://www.gamesradar.com/games/34-percent-of-game-devs-were-laid-off-in-the-past-2-years-gdc-survey-finds-and-over-80-percent-of-developers-are-concerned-about-their-future-in-games/",
+   "date": "2026-12-04T17:28:03.000Z",
+   "text": "\"What did y'all think was going to happen?\"",
+   "source": "GamesRadar",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "Official PlayStation Podcast Episode 554: Hard Mode",
+   "url": "https://blog.playstation.com/2026/12/04/official-playstation-podcast-episode-554-hard-mode/",
+   "date": "2026-12-04T17:24:57.000Z",
+   "text": "Email us at PSPodcast@sony.com! Subscribe via Apple Podcasts, Spotify, or download here Hey, y’all! O’Dell and Kristen are back this week to break down their holiday gaming plans, tackle som",
+   "source": "PlayStation Blog",
+   "platform": "PlayStation",
+   "topic": "news"
+  },
+  {
+   "title": "PUBG creator's studio apparently bankrupt 2 months after making its survival game free on Steam",
+   "url": "https://www.gamesradar.com/games/battle-royale/pubg-creators-studio-apparently-bankrupt-2-months-after-making-its-survival-game-free-on-steam-amid-internal-restructuring/",
+   "date": "2026-12-04T17:24:36.000Z",
+   "text": "Brendan Greene wanted to make \"something groundbreaking\"",
+   "source": "GamesRadar",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "This game about terraforming Mars in Windows 98 pleases my lizard brain like nothing else",
+   "url": "https://www.pcgamer.com/games/sim/this-game-about-terraforming-mars-in-windows-98-pleases-my-lizard-brain-like-nothing-else/",
+   "date": "2026-12-04T17:22:08.000Z",
+   "text": "Earth's done. We need a new planet to click.",
+   "source": "PC Gamer",
+   "platform": "PC",
+   "topic": "news"
+  },
+  {
+   "title": "Marvel's Iron Man physical release will have an actual disc, not a GTA 6-style code-in-box",
+   "url": "https://www.gamesradar.com/games/action/marvels-iron-man-physical-release-will-have-an-actual-disc-not-a-gta-6-style-code-in-box/",
+   "date": "2026-12-04T17:02:05.000Z",
+   "text": "It releases before Sony's cutoff, but it's still good to know",
+   "source": "GamesRadar",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "Share of the Week: Jump",
+   "url": "https://blog.playstation.com/2026/12/04/share-of-the-week-jump/",
+   "date": "2026-12-04T17:00:05.000Z",
+   "text": "Last week, we asked you to jump high in your favorite games using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights: call_me_xavii shared Leon riding through the ",
+   "source": "PlayStation Blog",
+   "platform": "PlayStation",
+   "topic": "news"
+  },
+  {
+   "title": "Invention that makes Lego PlayStation sets play actual PlayStation games reaches goal on Kickstarter",
+   "url": "https://www.eurogamer.net/play-games-on-lego-playstation-brickstation-kickstarter",
+   "date": "2026-12-04T16:57:40.000Z",
+   "text": "The biggest drawback of the Lego PlayStation kit released earlier this year is that for all it looks like the real thing, it doesn't play games. But a new invention called BrickStation allow",
+   "source": "Eurogamer",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "Avengers: Doomsday CCXP footage shows Steve Rogers arriving at Avengers Tower",
+   "url": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-ccxp-footage-shows-steve-rogers-arriving-at-avengers-tower/",
+   "date": "2026-12-04T16:46:46.000Z",
+   "text": "More Avengers: Doomsday footage has debuted at CCXP",
+   "source": "GamesRadar",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "Backbone is refreshing its PS5 mobile controller \"based on player feedback\"",
+   "url": "https://www.gamesradar.com/hardware/gaming-controllers/backbone-is-refreshing-its-ps5-mobile-controller-based-on-player-feedback-and-itll-be-the-first-licensed-device-to-have-access-to-ps5s-homegrown-audio-latency-tech/",
+   "date": "2026-12-04T16:46:25.000Z",
+   "text": "Backbone has announced the Neo, a refined version of its popular mobile controller that takes renewed aim at PlayStation players taking their games on the go.",
+   "source": "GamesRadar",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "Nintendo Introduces Flexible Payment Options For Switch 2 Purchases (US & Canada)",
+   "url": "https://www.nintendolife.com/news/2026/12/nintendo-introduces-flexible-payment-options-for-switch-2-purchases-us-and-canada",
+   "date": "2026-12-04T16:45:00.000Z",
+   "text": "Gotta get those Christmas sales. Nintendo and financial technology firm Klarna have today announced a new partnership to bring more flexible payment options to customers in the US and Canada",
+   "source": "Nintendo Life",
+   "platform": "Nintendo",
+   "topic": "news"
+  },
+  {
+   "title": "New Overwatch hero Hudson's teaser has a mystery character, and players can't decide on who it is",
+   "url": "https://www.gamesradar.com/games/fps/blizzard-snuck-a-mystery-character-into-new-overwatch-hero-hudsons-teaser-and-players-cant-decide-on-who-it-is/",
+   "date": "2026-12-04T16:44:26.000Z",
+   "text": "It's all vague for the time-being",
+   "source": "GamesRadar",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "Talking Point: How Many Awards Will Xbox Walk Away With At The Game Awards 2026?",
+   "url": "https://www.purexbox.com/features/talking-point-how-many-awards-will-xbox-walk-away-with-at-the-game-awards-2026",
+   "date": "2026-12-04T16:30:00.000Z",
+   "text": "Eight nominations, but how many wins? This year's Game Awards are right around the corner! TGA host Geoff Keighley is almost defrosted and we're ready for all the reveals, trailers, and that",
+   "source": "Pure Xbox",
+   "platform": "Xbox",
+   "topic": "news"
+  },
+  {
+   "title": "Two years after losing its developer and being indefinitely delayed, Prison Architect 2 resurfaces with a new release window - and yet another developer",
+   "url": "https://www.eurogamer.net/prison-architect-2-indefinite-delay-finally-release-date",
+   "date": "2026-12-04T16:26:50.000Z",
+   "text": "Two years after Paradox Interactive announced an indefinite delay for Prison Architect 2, the publisher has revealed its long-in-the-works management sequel will finally launch in \"spring\" 2",
+   "source": "Eurogamer",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "AMD says neural rendering is in the works to match Nvidia—and of backporting FSR, 'we did it for love'",
+   "url": "https://www.pcgamer.com/hardware/graphics-cards/amd-says-neural-rendering-is-in-the-works-to-match-nvidia-and-of-backporting-fsr-we-did-it-for-love/",
+   "date": "2026-12-04T16:10:04.000Z",
+   "text": "Soon you won't need to inject DLSS 5 into games with third-party mods.",
+   "source": "PC Gamer",
+   "platform": "PC",
+   "topic": "news"
+  },
+  {
+   "title": "Where to find a GTA 6 Buckingham Jubilee for Randy",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-buckingham-jubilee/",
+   "date": "2026-12-04T16:03:56.000Z",
+   "text": "You can pick up a bubblegum pink version of the British-inspired Buckingham Jubilee in GTA 6 - here's where",
+   "source": "GamesRadar",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "Marvel’s Wolverine December update out today, brings expanded combat options, Permadeath mode, and more",
+   "url": "https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/",
+   "date": "2026-12-04T16:00:45.000Z",
+   "text": "Hey everyone! We just dropped a fresh update for Marvel’s Wolverine that brings exciting features to the game, including a new Suit, Nightmare Trials, The Death of Wolverine mode, expanded c",
+   "source": "PlayStation Blog",
+   "platform": "PlayStation",
+   "topic": "news"
+  },
+  {
+   "title": "Gallery: Okami Fans Will Go Nuts Over Fangamer’s Latest Merch Drop",
+   "url": "https://www.nintendolife.com/news/2026/12/gallery-okami-fans-will-go-nuts-over-fangamers-latest-merch-drop",
+   "date": "2026-12-04T16:00:00.000Z",
+   "text": "A fine way to celebrate its 20th anniversary. If you, like me, are eagerly waiting for news on Clovers' upcoming Okami sequel, then Fangamer's new merch range may help tide you over. Celebra",
+   "source": "Nintendo Life",
+   "platform": "Nintendo",
+   "topic": "news"
+  },
+  {
+   "title": "PUBG creator Brendan Greene's studio PlayerUnknown Productions has filed for bankruptcy",
+   "url": "https://www.eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy",
+   "date": "2026-12-04T15:48:30.000Z",
+   "text": "The dream of remaking the internet appears to be over: PUBG creator Brendan Greene's studio PlayerUnknown Productions has declared bankruptcy. Read more",
+   "source": "Eurogamer",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "Sebastian Stan says his Batman 2 makeup changes his look and \"nobody\" noticed him in public",
+   "url": "https://www.gamesradar.com/entertainment/dc-movies/sebastian-stan-says-his-batman-2-makeup-changes-his-look-so-much-that-nobody-noticed-him-when-he-walked-around-town/",
+   "date": "2026-12-04T15:37:56.000Z",
+   "text": "\"We have the footage to prove it\"",
+   "source": "GamesRadar",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "Where to get a GTA 6 Benefactor Dubsta for Randy",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-benefactor-dubsta/",
+   "date": "2026-12-04T15:35:36.000Z",
+   "text": "When you're looking for the GTA 6 Benefacta Dubsta to check off Randy's list, here's where to go",
+   "source": "GamesRadar",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "Sharing Any New Layton Puzzle Solution Is Strictly \"Prohibited\", Says Level-5",
+   "url": "https://www.nintendolife.com/news/2026/12/sharing-any-new-layton-puzzle-solution-is-strictly-prohibited-says-level-5",
+   "date": "2026-12-04T15:30:00.000Z",
+   "text": "A true gentleman keeps his lips sealed, apparently. With mere days to go before Professor Layton and The New World of Steam finally arrives on Switch and Switch 2, Level-5 has shared its upd",
+   "source": "Nintendo Life",
+   "platform": "Nintendo",
+   "topic": "news"
+  },
+  {
+   "title": "GTA 6 modder uncovers map that looks like Liberty City hiding in a minigame, building up DLC hopes",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-modder-uncovers-map-that-looks-just-like-liberty-city-hiding-in-a-minigame-building-up-dlc-hopes-thanks-to-the-absurd-level-of-detail-we-were-never-meant-to-see/",
+   "date": "2026-12-04T15:29:08.000Z",
+   "text": "Rockstar is just flexing at this point",
+   "source": "GamesRadar",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "WoW: Forever's sweeping changes to health values are a massive shake-up to the entire game, despite being thrown into a random 'hotfix' on a Tuesday",
+   "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/",
+   "date": "2026-12-04T15:21:24.000Z",
+   "text": "Good (or bad) for your health.",
+   "source": "PC Gamer",
+   "platform": "PC",
+   "topic": "news"
+  },
+  {
+   "title": "Saros: how Rahul Kohli and Housemarque brought Arjun Devraj to life",
+   "url": "https://blog.playstation.com/2026/12/04/saros-how-rahul-kohli-and-housemarque-brought-arjun-devraj-to-life/",
+   "date": "2026-12-04T15:00:17.000Z",
+   "text": "Saros initially presents Arjun Devraj as a familiar action hero: gruff, capable, determined and ready to fight his way across a mysterious planet. That image slowly fractures as players disc",
+   "source": "PlayStation Blog",
+   "platform": "PlayStation",
+   "topic": "news"
+  },
+  {
+   "title": "’Xbox Enjoyed The Biggest Jump’ - Series X|S Sales Increase By Over 250% In Latest UK Data",
+   "url": "https://www.purexbox.com/news/2026/12/xbox-enjoyed-the-biggest-jump-series-xs-sales-increase-by-over-250percent-in-latest-uk-data",
+   "date": "2026-12-04T15:00:00.000Z",
+   "text": "For the period of late October to November. We've got some fresh data coming out about console sales in November this week, specifically for the UK market courtesy of The Game Business and N",
+   "source": "Pure Xbox",
+   "platform": "Xbox",
+   "topic": "news"
+  },
+  {
+   "title": "Rockstar wanted GTA 6 \"to be funny,\" but had to work out \"how to find satire in a post-satire world\"",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-wanted-gta-6-to-be-funny-but-had-to-work-out-how-to-find-satire-in-a-post-satire-world/",
+   "date": "2026-12-04T14:54:26.000Z",
+   "text": "\"We're all older now, and especially now, nihilism just felt like a poor fit\"",
+   "source": "GamesRadar",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "Report Indicates That Physical Switch 2 Games Are Very Expensive To Produce",
+   "url": "https://www.nintendolife.com/news/2026/12/report-indicates-that-physical-switch-2-games-are-very-expensive-to-produce",
+   "date": "2026-12-04T14:45:00.000Z",
+   "text": "It ain't looking good, folks. Nintendo's confirmation that Kirby and the World Beyond is going to be a Game-Key Card went down like a lead balloon this week. It seems, however, that the comp",
+   "source": "Nintendo Life",
+   "platform": "Nintendo",
+   "topic": "news"
+  },
+  {
+   "title": "Kill Team: Typhon introduces an unexpected twist to its competitive gameplay, and I think it might be a game-changer",
+   "url": "https://www.gamesradar.com/tabletop-gaming/kill-team-typhon-introduces-an-unexpected-twist-to-its-competitive-gameplay-and-i-think-it-might-be-a-game-changer/",
+   "date": "2026-12-04T14:26:38.000Z",
+   "text": "Kill Team: Typhon takes a very different approach thanks to Adversary Ops",
+   "source": "GamesRadar",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "Dressmaker review",
+   "url": "https://www.eurogamer.net/dressmaker-review",
+   "date": "2026-12-04T14:12:10.000Z",
+   "text": "I've been fussing in the moonlight over my silk flowers. I'd like to trail their prosecco petals down the neck of my newest dress, but I don't know if Marie would find the style too lachrymo",
+   "source": "Eurogamer",
+   "platform": "General",
+   "topic": "reviews"
+  },
+  {
+   "title": "Clair Obscur: Expedition 33 is referenced in new Rayman remake",
+   "url": "https://www.gamesradar.com/games/rayman/clair-obscur-expedition-33-is-referenced-in-new-rayman-remake-showing-no-bad-blood-to-the-devs-who-left-ubisoft-to-make-the-hit-rpg/",
+   "date": "2026-12-04T14:08:15.000Z",
+   "text": "For those who lum after",
+   "source": "GamesRadar",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "Feature: 25+ Of The Best Discounted Games & Add-Ons From Xbox’s Black Friday Beyond Sale",
+   "url": "https://www.purexbox.com/features/25plus-of-the-best-discounted-games-and-add-ons-from-xboxs-black-friday-beyond-sale",
+   "date": "2026-12-04T14:00:00.000Z",
+   "text": "Games, add-ons and BEYOND! Black Friday simply refuses to end, with Xbox's Black Friday Beyond sale offering a good selection of discounts on games and add-ons. The Beyond sale mostly focuse",
+   "source": "Pure Xbox",
+   "platform": "Xbox",
+   "topic": "news"
+  },
+  {
+   "title": "Community: It’s Time To Rate Your Favourite Switch 1 & 2 Games This Year",
+   "url": "https://www.nintendolife.com/news/2026/12/community-its-time-to-rate-your-favourite-switch-1-and-2-games-this-year",
+   "date": "2026-12-04T14:00:00.000Z",
+   "text": "G-O-T-Why? 'Cos I gotta. December is upon us and the GOTY cometh. The bulk of 2026's video games are now out the door, so it's time to think back on those releases from the early months that",
+   "source": "Nintendo Life",
+   "platform": "Nintendo",
+   "topic": "news"
+  },
+  {
+   "title": "Guide: Last Chance To Check Out These 24 Great Games In Nintendo’s ’Cyber Deals’ eShop Sale (Europe)",
+   "url": "https://www.nintendolife.com/guides/last-chance-to-check-out-these-24-great-games-in-nintendos-cyber-deals-eshop-sale-europe",
+   "date": "2026-12-04T13:30:00.000Z",
+   "text": "Yep, another one. This is your friendly reminder that the European eShop 'Cyber Deals' sale ends this Sunday (6th December), so you only have a couple of days left to make the most of the di",
+   "source": "Nintendo Life",
+   "platform": "Nintendo",
+   "topic": "news"
+  },
+  {
+   "title": "Guilty Gear Strive takes a leaf out of Street Fighter 6's book, reintroduces its own version of Capcom's controversial 'Modern Controls'",
+   "url": "https://www.eurogamer.net/guilty-gear-strive-modern-controls-nexus-simplified",
+   "date": "2026-12-04T13:07:40.000Z",
+   "text": "Arc System Works has announced 'Nexus Controls' for Guilty Gear Strive , the brilliant fighting game that launched in 2021 and has been consistently and thoughtfully updated ever since. Thes",
+   "source": "Eurogamer",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "Six Xbox Game Pass Titles Get New Reveals At Most Wanted 2026 Showcase",
+   "url": "https://www.purexbox.com/news/2026/12/six-xbox-game-pass-titles-get-new-reveals-at-most-wanted-2026-showcase",
+   "date": "2026-12-04T13:00:00.000Z",
+   "text": "Including a brand-new Game Pass announcement. Last night, the PC Gaming Show's \"Most Wanted\" stream delivered a plethora of new Xbox reveals. Of the 20 Xbox announcements, six upcoming Xbox ",
+   "source": "Pure Xbox",
+   "platform": "Xbox",
+   "topic": "news"
+  },
+  {
+   "title": "No Man's Sky boss assures eager fans planet sim Light No Fire is still on the way, but the studio isn't showing \"anything new just yet\"",
+   "url": "https://www.eurogamer.net/no-mans-sky-light-no-fire-hello-games-sean-murray-its-coming",
+   "date": "2026-12-04T12:58:10.000Z",
+   "text": "It's been close to three years since No Man's Sky follow-up Light No Fire made its intriguing Game Awards debut, and we've seen nothing more of the promising planet simulator since then. In ",
+   "source": "Eurogamer",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "Microsoft confirms some PCs aren't starting after the latest Windows update and gives a whole string of commands to get them working",
+   "url": "https://www.pcgamer.com/software/windows/microsoft-confirms-some-pcs-arent-starting-after-the-latest-windows-update-and-gives-a-whole-string-of-commands-to-get-them-working/",
+   "date": "2026-12-04T12:53:18.000Z",
+   "text": "Microsoft says it is working on a resolution for this problem that will be coming in the near future.",
+   "source": "PC Gamer",
+   "platform": "PC",
    "topic": "news"
   },
   {
@@ -26,24 +548,6 @@
    "text": "Don't mind if I do.",
    "source": "PC Gamer",
    "platform": "PC",
-   "topic": "news"
-  },
-  {
-   "title": "One of the best JRPGs of 2025 just got a huge content update with a new superboss",
-   "url": "https://www.gamesradar.com/games/jrpg/one-of-the-best-jrpgs-of-2025-just-got-a-huge-content-update-with-a-new-superboss-and-a-bunch-of-square-enix-crossover-characters-to-recruit/",
-   "date": "2026-12-04T12:18:05.000Z",
-   "text": "Octopath Traveler 0 is now a year old",
-   "source": "GamesRadar",
-   "platform": "General",
-   "topic": "news"
-  },
-  {
-   "title": "Where to get a GTA 6 Bravado Banshee for Randy",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bravado-banshee/",
-   "date": "2026-12-04T12:15:12.000Z",
-   "text": "If you're looking to pick up a Bravado Banshee in GTA 6, there's one in particular that I recommend",
-   "source": "GamesRadar",
-   "platform": "General",
    "topic": "news"
   },
   {
@@ -74,15 +578,6 @@
    "topic": "news"
   },
   {
-   "title": "Final Fantasy 14 Evercold benchmark arrives in 3 days, giving us a taste of 8.0 character creation",
-   "url": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-14-evercold-benchmark-arrives-in-3-days-giving-us-our-first-taste-of-the-mmos-new-character-creation-tools/",
-   "date": "2026-12-04T11:48:15.000Z",
-   "text": "Be still, my catgirl heart",
-   "source": "GamesRadar",
-   "platform": "General",
-   "topic": "news"
-  },
-  {
    "title": "Resident Evil Requiem’s DLC Expansion Is \"Progressing Smoothly\"",
    "url": "https://www.nintendolife.com/news/2026/12/resident-evil-requiems-dlc-expansion-is-progressing-smoothly",
    "date": "2026-12-04T11:45:00.000Z",
@@ -92,48 +587,12 @@
    "topic": "news"
   },
   {
-   "title": "Dispatch season 2 finally announced, but it might be a while before it actually returns",
-   "url": "https://www.gamesradar.com/games/adventure/dispatch-season-2-finally-announced-by-adhoc-studio-but-it-might-be-a-while-before-the-telltale-inspired-superhero-comedy-actually-returns/",
-   "date": "2026-12-04T11:34:59.000Z",
-   "text": "Could we see more at a certain awards show?",
-   "source": "GamesRadar",
-   "platform": "General",
-   "topic": "news"
-  },
-  {
    "title": "Google, Microsoft, Anthropic and OpenAI join the NSA in push for even more advanced encryption 'as soon as possible'",
    "url": "https://www.pcgamer.com/software/security/google-microsoft-anthropic-and-openai-join-the-nsa-in-push-for-even-more-advanced-encryption-as-soon-as-possible/",
    "date": "2026-12-04T11:26:44.000Z",
    "text": "'We're all trying to find the guy who did this,' the AI companies say in perfect unison.",
    "source": "PC Gamer",
    "platform": "PC",
-   "topic": "news"
-  },
-  {
-   "title": "Marvel has hidden a Tony Stark Easter egg in the new Avengers: Doomsday song",
-   "url": "https://www.gamesradar.com/entertainment/marvel-movies/marvel-has-hidden-a-tony-stark-easter-egg-in-the-new-avengers-doomsday-song/",
-   "date": "2026-12-04T11:20:55.000Z",
-   "text": "\"Mr. Stark, I don't feel so good\"",
-   "source": "GamesRadar",
-   "platform": "General",
-   "topic": "news"
-  },
-  {
-   "title": "Robert Downey Jr. says Doomsday proves everybody is \"one decision\" away from being a villain, so did Stark create Doom?",
-   "url": "https://www.gamesradar.com/entertainment/marvel-movies/robert-downey-jr-says-doomsday-proves-everybody-is-one-decision-away-from-becoming-a-villain-and-now-were-more-convinced-than-ever-that-iron-man-caused-doom/",
-   "date": "2026-12-04T11:11:22.000Z",
-   "text": "Robert Downey Jr. won't reveal how Doctor Doom and Tony Stark are connected, but says both were \"one event\" away from either being a hero or a villain",
-   "source": "GamesRadar",
-   "platform": "General",
-   "topic": "news"
-  },
-  {
-   "title": "Star Wars screen tests are starting for Jon Watts' new trilogy – and a new generation are linked",
-   "url": "https://www.gamesradar.com/entertainment/star-wars-movies/star-wars-screen-tests-are-starting-for-jon-watts-new-trilogy-and-a-new-generation-of-actors-are-linked/",
-   "date": "2026-12-04T11:05:37.000Z",
-   "text": "Casting is beginning for Episode 10",
-   "source": "GamesRadar",
-   "platform": "General",
    "topic": "news"
   },
   {
@@ -164,30 +623,12 @@
    "topic": "news"
   },
   {
-   "title": "Palworld 1.1 is an update \"based on fan requests,\" Pocketpair lead teases, and it's arriving in under 2 weeks",
-   "url": "https://www.gamesradar.com/games/survival/palworld-1-1-is-an-update-based-on-fan-requests-pocketpair-lead-teases-and-its-arriving-in-under-2-weeks/",
-   "date": "2026-12-04T10:59:50.000Z",
-   "text": "Side by Side is all about \"community feedback\"",
-   "source": "GamesRadar",
-   "platform": "General",
-   "topic": "news"
-  },
-  {
    "title": "Dispatch season 2 is in development, and 'your choices from Season 1' will matter",
    "url": "https://www.pcgamer.com/games/adventure/dispatch-season-2-is-in-development-and-your-choices-from-season-1-will-matter/",
    "date": "2026-12-04T10:58:49.000Z",
    "text": "Invisigal will remember this.",
    "source": "PC Gamer",
    "platform": "PC",
-   "topic": "news"
-  },
-  {
-   "title": "Avengers: Secret Wars has started filming ahead of its December 2027 release date",
-   "url": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-secret-wars-has-started-filming-ahead-of-its-december-2027-release-date/",
-   "date": "2026-12-04T10:54:57.000Z",
-   "text": "The Avengers: Doomsday sequel has started filming",
-   "source": "GamesRadar",
-   "platform": "General",
    "topic": "news"
   },
   {
@@ -209,15 +650,6 @@
    "topic": "esports"
   },
   {
-   "title": "When to sell Audacity coin in GTA 6",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-audacity-coin-dacity/",
-   "date": "2026-12-04T10:17:08.000Z",
-   "text": "The perfect moment to sell your DaCity coin in GTA 6 is during the final mission",
-   "source": "GamesRadar",
-   "platform": "General",
-   "topic": "news"
-  },
-  {
    "title": "New Octopath Traveler 0 Update Adds New Residents & More, Here Are The Full Patch Notes",
    "url": "https://www.nintendolife.com/news/2026/12/new-octopath-traveler-0-update-adds-new-residents-and-more-here-are-the-full-patch-notes",
    "date": "2026-12-04T10:15:00.000Z",
@@ -232,15 +664,6 @@
    "date": "2026-12-04T10:14:00.000Z",
    "text": "Dispatch Season 2 has officially been announced. Developer AdHoc confirmed the news last night at the end of a Dispatch anniversary musical concert in Hollywood, Los Angeles. Actor Aaron Pau",
    "source": "Eurogamer",
-   "platform": "General",
-   "topic": "news"
-  },
-  {
-   "title": "Joe Russo says there are only two MCU projects you actually need to see before Avengers: Doomsday",
-   "url": "https://www.gamesradar.com/entertainment/marvel-movies/joe-russo-says-there-are-only-two-mcu-projects-you-actually-need-to-see-before-avengers-doomsday/",
-   "date": "2026-12-04T09:52:48.000Z",
-   "text": "Forget the full rewatch list",
-   "source": "GamesRadar",
    "platform": "General",
    "topic": "news"
   },
@@ -326,24 +749,6 @@
    "topic": "news"
   },
   {
-   "title": "Larian says RPG players \"who like to min-max everything\" will have a bad time in Divinity",
-   "url": "https://www.gamesradar.com/games/rpg/larian-says-rpg-players-who-like-to-min-max-everything-will-struggle-with-divinity-because-the-entire-world-changes-based-on-your-choices/",
-   "date": "2026-12-04T00:41:11.000Z",
-   "text": "\"The entire world changes as a result of things that the player is going to do\"",
-   "source": "GamesRadar",
-   "platform": "General",
-   "topic": "news"
-  },
-  {
-   "title": "Star Wars Zero Company could be coming to Switch 2 if a Taiwan ratings board is to be believed",
-   "url": "https://www.gamesradar.com/games/strategy/star-wars-zero-company-could-be-coming-to-switch-2-if-a-taiwan-ratings-board-is-to-be-believed/",
-   "date": "2026-12-03T23:28:16.000Z",
-   "text": "The XCOM-like has been rated for Switch 2 in Taiwan",
-   "source": "GamesRadar",
-   "platform": "General",
-   "topic": "news"
-  },
-  {
    "title": "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC",
    "url": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
    "date": "2026-12-03T23:18:34.000Z",
@@ -353,30 +758,12 @@
    "topic": "news"
   },
   {
-   "title": "Divinity makes Baldur's Gate 3 \"look like it was a linear game,\" Larian boss Swen Vincke says",
-   "url": "https://www.gamesradar.com/games/rpg/divinity-makes-baldurs-gate-3-look-like-it-was-a-linear-game-larian-boss-swen-vincke-says-weve-never-done-something-like-this-before/",
-   "date": "2026-12-03T22:49:49.000Z",
-   "text": "\"It's the same leap as you saw from Divinity: Original Sin 2 to Baldur's Gate 3\"",
-   "source": "GamesRadar",
-   "platform": "General",
-   "topic": "news"
-  },
-  {
    "title": "Twitch's new CEO is chairman of the board at Discord and a former Google executive",
    "url": "https://www.pcgamer.com/software/platforms/twitchs-new-ceo-is-chairman-of-the-board-at-discord-and-a-former-google-executive/",
    "date": "2026-12-03T22:38:07.000Z",
    "text": "Stephen Gillett says he'll step down from his roles at Discord and Verily Health when he takes over Twitch in January.",
    "source": "PC Gamer",
    "platform": "PC",
-   "topic": "news"
-  },
-  {
-   "title": "Robert Pattinson says his Dune 3 voice is a cross between Lawrence of Arabia and Mrs. Doubtfire",
-   "url": "https://www.gamesradar.com/entertainment/sci-fi-movies/robert-pattinson-says-his-dune-3-villain-voice-is-a-cross-between-lawrence-of-arabia-and-mrs-doubtfire/",
-   "date": "2026-12-03T22:20:09.000Z",
-   "text": "Pattinson can be both Mrs. Doubtfire and James Bond, as a treat",
-   "source": "GamesRadar",
-   "platform": "General",
    "topic": "news"
   },
   {
@@ -416,128 +803,11 @@
    "topic": "news"
   },
   {
-   "title": "Larian's making big improvements to Divinity's mocap, lighting and crowd tech: 'It's night and day from what we had on Baldur's Gate'",
-   "url": "https://www.pcgamer.com/games/rpg/larians-making-big-improvements-to-divinitys-mocap-lighting-and-crowd-tech-its-night-and-day-from-what-we-had-on-baldurs-gate/",
-   "date": "2026-12-03T22:07:08.000Z",
-   "text": "Let there be light.",
-   "source": "PC Gamer",
-   "platform": "PC",
-   "topic": "news"
-  },
-  {
-   "title": "Larian is pulling out all the stops to finally wrangle Divinity's worldbuilding 'because lore is in service of stories'",
-   "url": "https://www.pcgamer.com/games/rpg/larian-is-pulling-out-all-the-stops-to-finally-wrangle-divinitys-worldbuilding-because-lore-is-in-service-of-stories/",
-   "date": "2026-12-03T22:05:46.000Z",
-   "text": "The Divinity timeline has always been a bit nuts.",
-   "source": "PC Gamer",
-   "platform": "PC",
-   "topic": "news"
-  },
-  {
-   "title": "Divinity has more lines of dialogue than Baldur's Gate 3 and will let you customise your lizard character's genitals, so it's no surprise it's topped the PC Gaming Show: Most Wanted list for 2026",
-   "url": "https://www.pcgamer.com/games/rpg/divinity-has-more-lines-of-dialogue-than-baldurs-gate-3-and-will-let-you-customise-your-lizard-characters-genitals-so-its-no-surprise-its-topped-the-pc-gaming-show-most-wanted-list-for-2026/",
-   "date": "2026-12-03T22:05:25.000Z",
-   "text": "The gold medal goes to Larian's upcoming RPG.",
-   "source": "PC Gamer",
-   "platform": "PC",
-   "topic": "news"
-  },
-  {
-   "title": "Larian says Divinity will go hard on 'world changes', and it sounds to me like: What if you could see BG3's Shadow-Cursed Lands after you uncurse them",
-   "url": "https://www.pcgamer.com/games/rpg/larian-says-divinity-will-go-hard-on-world-changes-and-it-sounds-to-me-like-what-if-you-could-see-bg3s-shadow-cursed-lands-after-you-uncurse-them/",
-   "date": "2026-12-03T22:04:04.000Z",
-   "text": "Sign me up. Now. Please.",
-   "source": "PC Gamer",
-   "platform": "PC",
-   "topic": "news"
-  },
-  {
-   "title": "Live-action Critical Role movie in development: \"A feature film has been a longtime ambition for us\"",
-   "url": "https://www.gamesradar.com/entertainment/live-action-movies/live-action-critical-role-movie-in-development-making-a-feature-film-has-been-a-longtime-ambition-for-us/",
-   "date": "2026-12-03T22:03:54.000Z",
-   "text": "After the success of The Legend of Vox Machina, Critical Role is headed for live-action",
-   "source": "GamesRadar",
-   "platform": "General",
-   "topic": "news"
-  },
-  {
-   "title": "Divinity's choices make Baldur's Gate 3 'look like it was a linear game', says Larian boss Swen Vincke",
-   "url": "https://www.pcgamer.com/games/rpg/divinitys-choices-make-bg3-look-like-it-was-a-linear-game-says-larian-boss-swen-vincke/",
-   "date": "2026-12-03T22:01:49.000Z",
-   "text": "Route and branches.",
-   "source": "PC Gamer",
-   "platform": "PC",
-   "topic": "news"
-  },
-  {
    "title": "One of the prettiest and deepest retro RPGs in recent years, Roadwarden, is getting a spiritual sequel",
    "url": "https://www.eurogamer.net/roadwarden-spiritual-sequel-roadless-fantasy-rpg",
    "date": "2026-12-03T22:00:00.000Z",
    "text": "Roadwarden, one of the best role-playing games we've played in recent years, is getting a spiritual sequel. It's called Roadless and it was announced by developer Moral Anxiety today. Read m",
    "source": "Eurogamer",
-   "platform": "General",
-   "topic": "news"
-  },
-  {
-   "title": "Months after massive Xbox layoffs, ZeniMax Online Studios is closing the official Elder Scrolls Online forums",
-   "url": "https://www.pcgamer.com/games/mmo/months-after-massive-xbox-layoffs-zenimax-online-studios-is-closing-the-official-elder-scrolls-online-forums/",
-   "date": "2026-12-03T21:58:08.000Z",
-   "text": "\"This is the natural evolution of online communities, and we're committed to focusing our efforts, time, and resources where the majority of our players are.\"",
-   "source": "PC Gamer",
-   "platform": "PC",
-   "topic": "news"
-  },
-  {
-   "title": "Survive a sunken wreck full of surreal visions in unique new horror game Breathless",
-   "url": "https://www.pcgamer.com/games/horror/survive-a-sunken-wreck-full-of-surreal-visions-in-unique-new-horror-game-breathless/",
-   "date": "2026-12-03T21:57:46.000Z",
-   "text": "Is that a talking jellyfish?",
-   "source": "PC Gamer",
-   "platform": "PC",
-   "topic": "news"
-  },
-  {
-   "title": "Bungie addresses \"the haters\" as it tries to save Marathon, admits \"the public is correctly dubious\"",
-   "url": "https://www.gamesradar.com/games/fps/bungie-addresses-the-haters-as-it-tries-to-save-marathon-admits-the-public-is-correctly-so-dubious-about-approaching-the-game/",
-   "date": "2026-12-03T21:57:14.000Z",
-   "text": "\"Do you think we lost a lot of players in that space?\"",
-   "source": "GamesRadar",
-   "platform": "General",
-   "topic": "news"
-  },
-  {
-   "title": "Train a team of warriors to become the champions of ancient Rome in Gladiatoria, a blood-soaked strategy autobattler",
-   "url": "https://www.pcgamer.com/games/strategy/train-a-team-of-warriors-to-become-the-champions-of-ancient-rome-in-gladiatoria-a-blood-soaked-strategy-autobattler/",
-   "date": "2026-12-03T21:55:23.000Z",
-   "text": "Finally, a game where I can teach criminals to beat each other to death.",
-   "source": "PC Gamer",
-   "platform": "PC",
-   "topic": "news"
-  },
-  {
-   "title": "Roguelike shoot 'em up Maximum Thunderness looks like a playable Saturday morning cartoon, and it's out in January",
-   "url": "https://www.pcgamer.com/games/roguelike/roguelike-shoot-em-up-maximum-thunderness-looks-like-a-playable-saturday-morning-cartoon-and-its-out-in-january/",
-   "date": "2026-12-03T21:49:59.000Z",
-   "text": "Take control of one of three heroes as you battle an alien menace.",
-   "source": "PC Gamer",
-   "platform": "PC",
-   "topic": "news"
-  },
-  {
-   "title": "The creator of Roadwarden is back with an 'open world text RPG': Roadless",
-   "url": "https://www.pcgamer.com/games/rpg/the-creator-of-roadwarden-is-back-with-an-open-world-text-rpg-roadless/",
-   "date": "2026-12-03T21:49:01.000Z",
-   "text": "I'm here to ward roads and chew bubblegum, and I'm all out of roads.",
-   "source": "PC Gamer",
-   "platform": "PC",
-   "topic": "news"
-  },
-  {
-   "title": "Sean Murray has been working on Light No Fire \"for 7 years now\" and feels Steam wishlist pressure",
-   "url": "https://www.gamesradar.com/games/survival/sean-murray-has-been-working-on-light-no-fire-for-7-years-now-and-feels-the-pressure-of-all-those-steam-wishlists-every-day/",
-   "date": "2026-12-03T21:46:26.000Z",
-   "text": "\"Honestly, it's coming, and hopefully it'll be worth the wait\"",
-   "source": "GamesRadar",
    "platform": "General",
    "topic": "news"
   },
@@ -548,24 +818,6 @@
    "text": "Anytime, anywhere. Stop your grinnin' and drop your linen, because remaster specialist Nightdive Studios has announced its next project, and it's a doozy . Alien Trilogy: Definitive Edition ",
    "source": "Nintendo Life",
    "platform": "Nintendo",
-   "topic": "news"
-  },
-  {
-   "title": "Zenless Zone Zero devs \"sincerely apologize\" to fans of male characters, make \"urgent revisions\"",
-   "url": "https://www.gamesradar.com/games/action-rpg/zenless-zone-zero-devs-sincerely-apologize-to-fans-of-male-characters-make-urgent-revisions-to-event-accused-of-mocking-husbando-defenders/",
-   "date": "2026-12-03T19:28:08.000Z",
-   "text": "Zenless Zone Zero is known to throw male characters to the wolves",
-   "source": "GamesRadar",
-   "platform": "General",
-   "topic": "news"
-  },
-  {
-   "title": "The 4 best new shows and movies streaming this week on Netflix, Apple TV, Hulu, Prime Video, and more (December 5-6)",
-   "url": "https://www.gamesradar.com/entertainment/streaming-services/the-4-best-new-shows-and-movies-streaming-this-week-on-netflix-apple-tv-hulu-prime-video-and-more-december-5-6/",
-   "date": "2026-12-03T19:00:00.000Z",
-   "text": "Here's our pick of the best new movies and shows to enjoy this weekend",
-   "source": "GamesRadar",
-   "platform": "General",
    "topic": "news"
   },
   {
@@ -587,39 +839,12 @@
    "topic": "news"
   },
   {
-   "title": "Rockstar co-founder Dan Houser: \"GTA has to be an M rating - it can't be softened to make it family-friendly\"",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/quote-of-the-day-by-rockstar-co-founder-dan-houser-gta-has-to-be-an-m-rating-it-cant-be-softened-to-make-it-family-friendly/",
-   "date": "2026-12-03T18:00:00.000Z",
-   "text": "Chinatown Wars offered a new challenge for GTA to overcome",
-   "source": "GamesRadar",
-   "platform": "General",
-   "topic": "news"
-  },
-  {
-   "title": "Helldivers 2 and Dune collab finally announced, adding a new weapon, skin, and more in time for Dune 3",
-   "url": "https://www.gamesradar.com/games/third-person-shooter/helldivers-2-and-dune-collab-finally-announced-with-a-warbond-adding-a-new-weapon-skin-and-more-just-in-time-for-dune-3/",
-   "date": "2026-12-03T17:34:51.000Z",
-   "text": "Arrowhead is heading to Arrakis",
-   "source": "GamesRadar",
-   "platform": "General",
-   "topic": "news"
-  },
-  {
    "title": "Xbox Officially Acquires New Studio To Develop The Next Halo Game",
    "url": "https://www.purexbox.com/news/2026/12/xbox-officially-acquires-new-studio-to-develop-the-next-halo-game",
    "date": "2026-12-03T17:33:00.000Z",
    "text": "Under the Activision umbrella. Big news today! Xbox and Activision are announcing that they've acquired a new studio called Methodical Games to develop the next entry in the Halo series, pla",
    "source": "Pure Xbox",
    "platform": "Xbox",
-   "topic": "news"
-  },
-  {
-   "title": "Where to find One-Eyed Willie's in GTA 6 for unique vehicle customizations",
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-one-eyed-willies/",
-   "date": "2026-12-03T17:32:23.000Z",
-   "text": "The GTA 6 One-Eyed Willie's Mod Shop is exclusive to the Ultimate Edition and provides bespoke mystery paint jobs for all vehicles",
-   "source": "GamesRadar",
-   "platform": "General",
    "topic": "news"
   },
   {
@@ -893,51 +1118,6 @@
    "topic": "news"
   },
   {
-   "title": "Nintendo Mobile Game ’Pictonico’ Adds Game Pack Vol. 3 And Pet Face Support",
-   "url": "https://www.nintendolife.com/news/2026/12/nintendo-mobile-game-pictonico-adds-game-pack-vol-3-and-pet-face-support",
-   "date": "2026-12-03T04:30:00.000Z",
-   "text": "Put your pets in the game! As you might recall, Nintendo surprised fans earlier this year with the release of its new WarioWare -like title, Pictonico! on mobile. This free-to-play started w",
-   "source": "Nintendo Life",
-   "platform": "Nintendo",
-   "topic": "news"
-  },
-  {
-   "title": "Round Up: The Reviews Are In For Monster Hunter Wilds’ Switch 2 Port",
-   "url": "https://www.nintendolife.com/news/2026/12/round-up-the-reviews-are-in-for-monster-hunter-wilds-switch-2-port",
-   "date": "2026-12-03T03:05:00.000Z",
-   "text": "Here's what the critics think. December is a very busy month for gaming, and apart from Rayman 's return, Capcom's port of Monster Hunter Wilds arrives on the Switch 2 this week. Our review ",
-   "source": "Nintendo Life",
-   "platform": "Nintendo",
-   "topic": "reviews"
-  },
-  {
-   "title": "Feature: DOOM, Gears, Wolfenstein Vets Behind ’No Law’ On Porting Cyberpunk Action RPG ’The Ascent’ To Switch 2",
-   "url": "https://www.nintendolife.com/features/doom-gears-wolfenstein-vets-behind-no-law-on-porting-cyberpunk-action-rpg-the-ascent-to-switch-2",
-   "date": "2026-12-03T02:05:00.000Z",
-   "text": "\"we’re excited for what that means for our future titles\". November was a huge month for games in 2026, but there's no time for rest, as December is sending the year out with a bang, in more",
-   "source": "Nintendo Life",
-   "platform": "Nintendo",
-   "topic": "news"
-  },
-  {
-   "title": "The First Review For Professor Layton And The New World Of Steam Is In",
-   "url": "https://www.nintendolife.com/news/2026/12/the-first-review-for-professor-layton-and-the-new-world-of-steam-is-in",
-   "date": "2026-12-03T01:55:00.000Z",
-   "text": "Famitsu delivers its final verdict. Well, after a long wait and some delays, Level-5's new title Professor Layton and The New World of Steam is finally here! The very first review from the f",
-   "source": "Nintendo Life",
-   "platform": "Nintendo",
-   "topic": "reviews"
-  },
-  {
-   "title": "Video: Rayman Legends: Retold Side-By-Side Graphics Comparison (Switch 2, PS5, Xbox)",
-   "url": "https://www.nintendolife.com/news/2026/12/video-rayman-legends-retold-side-by-side-graphics-comparison-switch-2-ps5-xbox",
-   "date": "2026-12-03T00:55:00.000Z",
-   "text": "Take a look. Rayman returns this week in Rayman Legends Retold and this includes the game's arrival on Switch 2 as well as exclusive outfits for each platform. If you are wondering how the N",
-   "source": "Nintendo Life",
-   "platform": "Nintendo",
-   "topic": "news"
-  },
-  {
    "title": "Asha Sharma Reveals 12 New Improvements Coming To Xbox Game Developers",
    "url": "https://www.purexbox.com/news/2026/12/asha-sharma-reveals-12-new-improvements-coming-to-xbox-game-developers",
    "date": "2026-12-02T23:28:00.000Z",
@@ -956,15 +1136,6 @@
    "topic": "news"
   },
   {
-   "title": "EA is finally giving us a proper look at Marvel's Iron Man tomorrow, \"for real,\" four years after it was first announced",
-   "url": "https://www.eurogamer.net/ea-first-look-marvels-iron-man",
-   "date": "2026-12-02T19:09:20.000Z",
-   "text": "Marvel's Iron Man is finally getting its first gameplay trailer tomorrow, EA has announced, four years after the superhero romp's initial reveal and weeks after unfinished footage from the g",
-   "source": "Eurogamer",
-   "platform": "General",
-   "topic": "news"
-  },
-  {
    "title": "Talking Point: Which Xbox Games Have Surprised You The Most In 2026?",
    "url": "https://www.purexbox.com/features/talking-point-which-xbox-games-have-surprised-you-the-most-in-2026",
    "date": "2026-12-02T19:00:00.000Z",
@@ -974,39 +1145,12 @@
    "topic": "news"
   },
   {
-   "title": "Nintendo Provides Statement On Why Kirby And The World Beyond Is A Game-Key Card",
-   "url": "https://www.nintendolife.com/news/2026/12/nintendo-provides-statement-on-why-kirby-and-the-world-beyond-is-a-game-key-card",
-   "date": "2026-12-02T18:15:00.000Z",
-   "text": "You won't like it, though. Nintendo ruffled more than a few feathers this week when it confirmed that Kirby and the World Beyond , the next mainline Kirby title, would be a Game-Key Card on ",
-   "source": "Nintendo Life",
-   "platform": "Nintendo",
-   "topic": "news"
-  },
-  {
    "title": "How one ghost sketch became Waltz and Jam, coming to PS5 on December 3",
    "url": "https://blog.playstation.com/2026/12/02/how-one-ghost-sketch-became-waltz-and-jam-coming-to-ps5-on-december-3/",
    "date": "2026-12-02T18:00:05.000Z",
    "text": "Hello, PlayStation players! I’m Hyojoeng Lee, working as the Art Director, at Flyway Games, a studio in Seoul, South Korea. Waltz and Jam arrives on PS5 on December 3, and before you head in",
    "source": "PlayStation Blog",
    "platform": "PlayStation",
-   "topic": "news"
-  },
-  {
-   "title": "State of Decay 3 finds a new publisher after split from Xbox and enters PC early access next March",
-   "url": "https://www.eurogamer.net/state-of-decay-3-new-publisher-early-access",
-   "date": "2026-12-02T17:52:30.000Z",
-   "text": "For the first time in series history, State of Decay 3 is entering early access next year. Developer Undead Labs has also found a new publisher after splitting from former owner Xbox, and pr",
-   "source": "Eurogamer",
-   "platform": "General",
-   "topic": "news"
-  },
-  {
-   "title": "Rockstar co-founder and former GTA lead writer Dan Houser announces another new triple-A open-world game, even though his first one still isn't out yet",
-   "url": "https://www.eurogamer.net/rockstar-founder-dan-houser-new-open-world-game-absurdaverse",
-   "date": "2026-12-02T17:32:20.000Z",
-   "text": "Absurd Ventures, the company founded by Rockstar Games co-founder Dan Houser - a key creator in the Grand Theft Auto and Red Dead Redemption series - has announced a second triple-A game pro",
-   "source": "Eurogamer",
-   "platform": "General",
    "topic": "news"
   },
   {
@@ -1028,30 +1172,12 @@
    "topic": "news"
   },
   {
-   "title": "As Valve cancels February Steam Next Fest, Itch.io rushes to plug the gap and announces a February games festival of its own",
-   "url": "https://www.eurogamer.net/itch-festival-steam-next-fest-cancelled",
-   "date": "2026-12-02T16:07:30.000Z",
-   "text": "Indie-focused PC gaming platform Itch.io has sniffed an opportunity. A day or so after Valve announced it was cancelling February's Steam Next Fest - while it works out how to deal with incr",
-   "source": "Eurogamer",
-   "platform": "General",
-   "topic": "news"
-  },
-  {
    "title": "UFC 6 Pride FC Expansion gameplay details revealed, out December 11",
    "url": "https://blog.playstation.com/2026/12/02/ufc-6-pride-fc-expansion-gameplay-details-revealed-out-december-11/",
    "date": "2026-12-02T16:00:23.000Z",
    "text": "The Pride FC Expansion comes to EA Sports UFC 6 on PS5 on December 11. It’s the first expansion we’ve made for an EA Sports UFC game. It adds 20 Pride fighters, a roped ring in place of the ",
    "source": "PlayStation Blog",
    "platform": "PlayStation",
-   "topic": "news"
-  },
-  {
-   "title": "A year after its ban from Steam and Epic, controversial farmyard horror Horses is back with an Anniversary Edition",
-   "url": "https://www.eurogamer.net/horses-controversy-steam-epic-anniversary-edition",
-   "date": "2026-12-02T15:58:30.000Z",
-   "text": "Subversive horror game Horses, which found itself embroiled in controversy last year when both Steam and Epic refused to sell it on their stores, celebrates its first birthday this week. And",
-   "source": "Eurogamer",
-   "platform": "General",
    "topic": "news"
   },
   {
@@ -1064,48 +1190,12 @@
    "topic": "news"
   },
   {
-   "title": "30 hours in, I think Switch 2 players are getting the best version of Monster Hunter Wilds",
-   "url": "https://www.eurogamer.net/monster-hunter-wilds-switch-2-impressions",
-   "date": "2026-12-02T15:04:00.000Z",
-   "text": "First thing's first, I know what you're thinking when you see that headline: I am not talking about performance here. Whatever arcane magic Capcom has worked on this port aside, I am fully a",
-   "source": "Eurogamer",
-   "platform": "General",
-   "topic": "news"
-  },
-  {
-   "title": "What happens if you block the roads in GTA 6? Someone has decided to find out",
-   "url": "https://www.eurogamer.net/grand-theft-auto-6-traffic-blocked-npc-driver-reaction",
-   "date": "2026-12-02T15:00:00.000Z",
-   "text": "There are many dramatic things you can do in Grand Theft Auto 6 - gang wars, parachuting, car chases at unbelievable speeds. But there are arguably just as many thrills in seeing how Rocksta",
-   "source": "Eurogamer",
-   "platform": "General",
-   "topic": "news"
-  },
-  {
    "title": "Microsoft Announces Six Games Adding DLCs To Xbox Game Pass",
    "url": "https://www.purexbox.com/news/2026/12/microsoft-announces-six-games-adding-dlcs-to-xbox-game-pass",
    "date": "2026-12-02T14:30:00.000Z",
    "text": "Including Starfield and DOOM Eternal! When Xbox did its usual roundup of (15) upcoming Xbox Game Pass titles yesterday, it was also mentioned that we're getting some DLCs in the near future,",
    "source": "Pure Xbox",
    "platform": "Xbox",
-   "topic": "news"
-  },
-  {
-   "title": "Thief: The Dark Project Remastered review",
-   "url": "https://www.eurogamer.net/thief-the-dark-project-remastered-review",
-   "date": "2026-12-02T14:00:00.000Z",
-   "text": "Early on while revisiting The Sword, one of Thief: The Dark Project 's most celebrated missions, a thought occurred that I don't think I've ever had before when playing the stealth classic: ",
-   "source": "Eurogamer",
-   "platform": "General",
-   "topic": "reviews"
-  },
-  {
-   "title": "The number of Steam games with gen-AI disclosures is on the rise, and it's making Steam's already challenging discoverability problem worse",
-   "url": "https://www.eurogamer.net/steam-generative-ai-disclosures-game-releases-increase",
-   "date": "2026-12-02T13:44:00.000Z",
-   "text": "The number of games disclosing generative-AI use on Steam continues to rise. According to new analysis, of the 11,127 games released in November, 230 of which had gen-AI disclosures on their",
-   "source": "Eurogamer",
-   "platform": "General",
    "topic": "news"
   },
   {
@@ -1154,100 +1244,10 @@
    "topic": "esports"
   },
   {
-   "title": "’We’re Keeping The New Logo’ - Bethesda Confirms Nostalgic Logo Animation Is Here To Stay",
-   "url": "https://www.purexbox.com/news/2026/12/were-keeping-the-new-logo-bethesda-confirms-nostalgic-logo-animation-is-here-to-stay",
-   "date": "2026-12-01T19:00:00.000Z",
-   "text": "ZeniMax Media rebrands to Bethesda Softworks. ZeniMax Media, the parent company of Bethesda Games Studios, id Software, and MachineGames, will now go by the corporate name Bethesda Softworks",
-   "source": "Pure Xbox",
-   "platform": "Xbox",
-   "topic": "news"
-  },
-  {
-   "title": "13 Games Are Leaving Xbox Game Pass In December 2026",
-   "url": "https://www.purexbox.com/news/2026/12/13-games-are-leaving-xbox-game-pass-in-december-2026",
-   "date": "2026-12-01T17:34:00.000Z",
-   "text": "Both early and late December departures confirmed. Microsoft has revealed the next 13 games leaving Xbox Game Pass in December 2026, with all of these being highlighted as \"leaving soon\" on ",
-   "source": "Pure Xbox",
-   "platform": "Xbox",
-   "topic": "news"
-  },
-  {
-   "title": "These 15 Games Are Coming To Xbox Game Pass (December 2-17)",
-   "url": "https://www.purexbox.com/news/2026/12/these-15-games-are-coming-to-xbox-game-pass-december-2-17",
-   "date": "2026-12-01T17:23:00.000Z",
-   "text": "Microsoft reveals the latest batch. Microsoft has revealed the first official roundup of Xbox Game Pass titles for December 2026, with 12 games joining various tiers of the service from Dece",
-   "source": "Pure Xbox",
-   "platform": "Xbox",
-   "topic": "news"
-  },
-  {
    "title": "Players’ Choice: Vote for November’s best new game",
    "url": "https://blog.playstation.com/2026/12/01/players-choice-vote-for-novembers-best-new-game-2/",
    "date": "2026-12-01T16:00:21.000Z",
    "text": "Last month was filled with record breaking performances! Some big new releases included Grand Theft Auto VI and Warhammer Survivors. Which game was your favorite? How does it work? At the en",
-   "source": "PlayStation Blog",
-   "platform": "PlayStation",
-   "topic": "news"
-  },
-  {
-   "title": "Last Chance: Xbox’s Black Friday Sale 2026 Ends In Less Than 48 Hours",
-   "url": "https://www.purexbox.com/news/2026/12/last-chance-xboxs-black-friday-sale-2026-ends-in-less-than-48-hours",
-   "date": "2026-12-01T16:00:00.000Z",
-   "text": "Make the most of some MASSIVE discounts. Xbox's Black Friday sale 2026 has been in full swing for the past few days, offering discounts of up to 90% across a whopping 2,000+ games. However, ",
-   "source": "Pure Xbox",
-   "platform": "Xbox",
-   "topic": "news"
-  },
-  {
-   "title": "RuneScape: Dragonwilds’ Timeless Treasures Collector’s Pack, 1.1 Update launch Dec 8",
-   "url": "https://blog.playstation.com/2026/12/01/runescape-dragonwilds-timeless-treasures-collectors-pack-1-1-update-launch-dec-8/",
-   "date": "2026-12-01T15:30:47.000Z",
-   "text": "As we close out the year celebrating 25 years of the RuneScape franchise, and the first RuneScape game on PlayStation, we’re looking back at our heritage and paying homage to classic pieces ",
-   "source": "PlayStation Blog",
-   "platform": "PlayStation",
-   "topic": "news"
-  },
-  {
-   "title": "Action RPG Second Stone announced for PS5",
-   "url": "https://blog.playstation.com/2026/12/01/action-rpg-second-stone-announced-for-ps5/",
-   "date": "2026-12-01T15:15:59.000Z",
-   "text": "I’m Anton Söderberg, PR &#38; Marketing Lead at Skyward Entertainment. We’re working on a vibrant, exploration-heavy Action RPG called Second Stone, and we’re pumped to announce our game is ",
-   "source": "PlayStation Blog",
-   "platform": "PlayStation",
-   "topic": "news"
-  },
-  {
-   "title": "’I Was Thinking Of Including Diapers’ - Hideo Kojima Warns OD Might Make You Wet Yourself In Fear",
-   "url": "https://www.purexbox.com/news/2026/12/i-was-thinking-of-including-diapers-hideo-kojima-warns-od-might-make-you-wet-yourself-in-fear",
-   "date": "2026-12-01T14:31:00.000Z",
-   "text": "Wouldn't want a second-hand 'Diaper Edition'. Death Stranding 's 12-inches of 'baby in a pod' made for a very weird Collector's Edition back in 2019, but Hideo Kojima could top that if he sh",
-   "source": "Pure Xbox",
-   "platform": "Xbox",
-   "topic": "news"
-  },
-  {
-   "title": "Helldivers 2 announces new Essential Warbond, Helldrivers, out Dec 8",
-   "url": "https://blog.playstation.com/2026/12/01/helldivers-2-announces-new-essential-warbond-helldrivers-out-dec-8/",
-   "date": "2026-12-01T14:00:13.000Z",
-   "text": "Helldivers, this Warbond looks a little different than you have seen before. We wanted to explore a highly focused, compact, just-as-bombastic selection of weapons, armor, and items wrapped ",
-   "source": "PlayStation Blog",
-   "platform": "PlayStation",
-   "topic": "news"
-  },
-  {
-   "title": "Rockstar Plans ’Sideways Expansion’ For Grand Theft Auto 6, Not Just GTA 6 Online",
-   "url": "https://www.purexbox.com/news/2026/12/rockstar-plans-sideways-expansion-for-grand-theft-auto-6-not-just-gta-6-online",
-   "date": "2026-12-01T13:30:00.000Z",
-   "text": "Comparisons to GTA's speedy PS2-era development. Rockstar Games plans to use Grand Theft Auto VI as a foundation to build new content at a faster pace. There's also the possibility of a \"sid",
-   "source": "Pure Xbox",
-   "platform": "Xbox",
-   "topic": "news"
-  },
-  {
-   "title": "PlayStation Blog Game of the Year Awards 2026: nominees announced, voting polls open",
-   "url": "https://blog.playstation.com/2026/12/01/playstation-blog-game-of-the-year-awards-2026-nominees-announced-voting-polls-open/",
-   "date": "2026-12-01T13:00:04.000Z",
-   "text": "It’s been a year filled with excellent games. Long-awaited sequels, new blockbusters, must-play indies and more. To celebrate those releases, and the talent behind them, we’re announcing the",
    "source": "PlayStation Blog",
    "platform": "PlayStation",
    "topic": "news"
@@ -1332,36 +1332,14 @@
   },
   {
    "store": "Steam",
-   "title": "Resident Evil Requiem",
-   "pct": 43,
-   "old": 69.99,
-   "price": 39.89,
+   "title": "Dirt Town",
+   "pct": 20,
+   "old": 24.49,
+   "price": 19.59,
    "currency": "EUR",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
-   "url": "https://store.steampowered.com/app/3764200/",
-   "ends": "2026-12-17T18:00:00.000Z"
-  },
-  {
-   "store": "Steam",
-   "title": "HUNGER",
-   "pct": 10,
-   "old": 39.95,
-   "price": 35.95,
-   "currency": "EUR",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/header.jpg?t=1796336786",
-   "url": "https://store.steampowered.com/app/1752080/",
-   "ends": "2026-12-17T18:00:40.000Z"
-  },
-  {
-   "store": "Steam",
-   "title": "PRAGMATA",
-   "pct": 34,
-   "old": 59.99,
-   "price": 39.59,
-   "currency": "EUR",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1791454600",
-   "url": "https://store.steampowered.com/app/3357650/",
-   "ends": "2026-12-17T18:00:00.000Z"
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
+   "url": "https://store.steampowered.com/app/5275590/",
+   "ends": "2026-12-18T18:00:35.000Z"
   },
   {
    "store": "Steam",
@@ -1376,14 +1354,25 @@
   },
   {
    "store": "Steam",
-   "title": "007 First Light",
-   "pct": 50,
+   "title": "Resident Evil Requiem",
+   "pct": 43,
    "old": 69.99,
-   "price": 34.99,
+   "price": 39.89,
    "currency": "EUR",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1796125511",
-   "url": "https://store.steampowered.com/app/3768760/",
-   "ends": "2026-12-07T18:00:00.000Z"
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
+   "url": "https://store.steampowered.com/app/3764200/",
+   "ends": "2026-12-17T18:00:00.000Z"
+  },
+  {
+   "store": "Steam",
+   "title": "Half-Life: Alyx",
+   "pct": 75,
+   "old": 57.99,
+   "price": 14.5,
+   "currency": "EUR",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/header.jpg?t=1790202165",
+   "url": "https://store.steampowered.com/app/546560/",
+   "ends": "2026-12-09T18:00:00.000Z"
   },
   {
    "store": "Steam",
@@ -1398,25 +1387,36 @@
   },
   {
    "store": "Steam",
-   "title": "Satisfactory",
-   "pct": 30,
-   "old": 38.99,
-   "price": 27.29,
+   "title": "007 First Light",
+   "pct": 50,
+   "old": 69.99,
+   "price": 34.99,
    "currency": "EUR",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526870/header.jpg?t=1791192059",
-   "url": "https://store.steampowered.com/app/526870/",
-   "ends": "2026-12-17T18:00:00.000Z"
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1796125511",
+   "url": "https://store.steampowered.com/app/3768760/",
+   "ends": "2026-12-07T18:00:00.000Z"
   },
   {
    "store": "Steam",
-   "title": "SILENT HILL 2 & SILENT HILL f Standard Dual Pack",
-   "pct": 65,
-   "old": 99.99,
-   "price": 34.99,
+   "title": "Split Fiction",
+   "pct": 40,
+   "old": 49.99,
+   "price": 29.99,
    "currency": "EUR",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1412913/7a18bda5c6ec6a6a53a880ec4451349ab4da1bfe/header_ratio.jpg?t=1764007149",
-   "url": "https://store.steampowered.com/app/1412913/",
-   "ends": "2026-12-09T18:00:00.000Z"
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/header.jpg?t=1763484567",
+   "url": "https://store.steampowered.com/app/2001120/",
+   "ends": "2026-12-07T18:00:00.000Z"
+  },
+  {
+   "store": "Steam",
+   "title": "HUNGER",
+   "pct": 10,
+   "old": 39.95,
+   "price": 35.95,
+   "currency": "EUR",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/header.jpg?t=1796336786",
+   "url": "https://store.steampowered.com/app/1752080/",
+   "ends": "2026-12-17T18:00:40.000Z"
   }
  ],
  "epic": {
