@@ -1,6 +1,33 @@
 {
- "generatedAt": "2026-12-05T23:44:21.354Z",
+ "generatedAt": "2026-12-06T05:24:42.060Z",
  "items": [
+  {
+   "title": "Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route",
+   "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route/",
+   "date": "2026-12-06T02:39:00.000Z",
+   "text": "Which will make the people who hate Pierre happy.",
+   "source": "PC Gamer",
+   "platform": "PC",
+   "topic": "news"
+  },
+  {
+   "title": "Round Up: The Reviews For Dragon Quest Monsters: The Withered World Are In",
+   "url": "https://www.nintendolife.com/news/2026/12/round-up-the-reviews-for-dragon-quest-monsters-the-withered-world-are-in",
+   "date": "2026-12-06T01:30:00.000Z",
+   "text": "Here's what the critics think. It's been an incredibly busy start to December and to add to this, Square Enix this week released Dragon Quest Monsters: The Withered World . Read the full art",
+   "source": "Nintendo Life",
+   "platform": "Nintendo",
+   "topic": "reviews"
+  },
+  {
+   "title": "Jensen Huang said 'I don't know' and 'I do not recall' a total of 260 times during closed-door testimony",
+   "url": "https://www.pcgamer.com/software/ai/jensen-huang-said-i-dont-know-and-i-do-not-recall-a-total-of-260-times-during-closed-door-testimony/",
+   "date": "2026-12-06T00:14:51.000Z",
+   "text": "That's 138 times he did not know something and 122 he did not recall.",
+   "source": "PC Gamer",
+   "platform": "PC",
+   "topic": "news"
+  },
   {
    "title": "Thief: The Tarnished Mirror co-director says continuing the series is 'a privilege words can't describe'",
    "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-co-director-says-continuing-the-series-is-a-privilege-words-cant-describe/",
@@ -812,24 +839,6 @@
    "topic": "news"
   },
   {
-   "title": "Google, Microsoft, Anthropic and OpenAI join the NSA in push for even more advanced encryption 'as soon as possible'",
-   "url": "https://www.pcgamer.com/software/security/google-microsoft-anthropic-and-openai-join-the-nsa-in-push-for-even-more-advanced-encryption-as-soon-as-possible/",
-   "date": "2026-12-04T11:26:44.000Z",
-   "text": "'We're all trying to find the guy who did this,' the AI companies say in perfect unison.",
-   "source": "PC Gamer",
-   "platform": "PC",
-   "topic": "news"
-  },
-  {
-   "title": "Resident Evil Requiem producer confirms that 'development is proceeding smoothly' for its upcoming mystery DLC",
-   "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-requiem-producer-confirms-that-development-is-proceeding-smoothly-for-its-upcoming-mystery-dlc/",
-   "date": "2026-12-04T11:05:20.000Z",
-   "text": "What's nine more months?",
-   "source": "PC Gamer",
-   "platform": "PC",
-   "topic": "news"
-  },
-  {
    "title": "10+ Xbox Games Are Out Today, Including A New Co-op Game About Digging A Hole (December 4)",
    "url": "https://www.purexbox.com/news/2026/12/10plus-xbox-games-are-out-today-including-a-new-co-op-game-about-digging-a-hole-december-4",
    "date": "2026-12-04T11:00:00.000Z",
@@ -1008,15 +1017,6 @@
    "source": "Nintendo Life",
    "platform": "Nintendo",
    "topic": "reviews"
-  },
-  {
-   "title": "Nearly 50 Games Are Coming To Switch eShop This Week (North America)",
-   "url": "https://www.nintendolife.com/news/2026/12/nearly-50-games-are-coming-to-switch-eshop-this-week-north-america",
-   "date": "2026-12-03T16:30:00.000Z",
-   "text": "Of Mice and Monsters. It's time for North America's Nintendo Download update and our Switch eShop round-up for December 3rd . Xenoblade Chronicles 3 's Switch 2 Edition marks Nintendo's fina",
-   "source": "Nintendo Life",
-   "platform": "Nintendo",
-   "topic": "news"
   },
   {
    "title": "Free Play Days: Try These Xbox Games For Free (December 3-9)",
@@ -1343,28 +1343,6 @@
   },
   {
    "store": "Steam",
-   "title": "Grand Theft Auto V Enhanced",
-   "pct": 56,
-   "old": 44.99,
-   "price": 19.79,
-   "currency": "EUR",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
-   "url": "https://store.steampowered.com/app/3240220/",
-   "ends": "2026-12-07T18:00:00.000Z"
-  },
-  {
-   "store": "Steam",
-   "title": "Split Fiction",
-   "pct": 40,
-   "old": 49.99,
-   "price": 29.99,
-   "currency": "EUR",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/header.jpg?t=1763484567",
-   "url": "https://store.steampowered.com/app/2001120/",
-   "ends": "2026-12-07T18:00:00.000Z"
-  },
-  {
-   "store": "Steam",
    "title": "Cyberpunk 2077: Phantom Liberty",
    "pct": 40,
    "old": 29.99,
@@ -1383,6 +1361,28 @@
    "currency": "EUR",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1796125511",
    "url": "https://store.steampowered.com/app/3768760/",
+   "ends": "2026-12-07T18:00:00.000Z"
+  },
+  {
+   "store": "Steam",
+   "title": "SILENT HILL 2 & SILENT HILL f Standard Dual Pack",
+   "pct": 65,
+   "old": 99.99,
+   "price": 34.99,
+   "currency": "EUR",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1412913/7a18bda5c6ec6a6a53a880ec4451349ab4da1bfe/header_ratio.jpg?t=1764007149",
+   "url": "https://store.steampowered.com/app/1412913/",
+   "ends": "2026-12-09T18:00:00.000Z"
+  },
+  {
+   "store": "Steam",
+   "title": "Grand Theft Auto V Enhanced",
+   "pct": 56,
+   "old": 44.99,
+   "price": 19.79,
+   "currency": "EUR",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+   "url": "https://store.steampowered.com/app/3240220/",
    "ends": "2026-12-07T18:00:00.000Z"
   },
   {
@@ -1409,14 +1409,14 @@
   },
   {
    "store": "Steam",
-   "title": "HUNGER",
-   "pct": 10,
-   "old": 39.95,
-   "price": 35.95,
+   "title": "Split Fiction",
+   "pct": 40,
+   "old": 49.99,
+   "price": 29.99,
    "currency": "EUR",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/header.jpg?t=1796336786",
-   "url": "https://store.steampowered.com/app/1752080/",
-   "ends": "2026-12-17T18:00:40.000Z"
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/header.jpg?t=1763484567",
+   "url": "https://store.steampowered.com/app/2001120/",
+   "ends": "2026-12-07T18:00:00.000Z"
   }
  ],
  "epic": {
