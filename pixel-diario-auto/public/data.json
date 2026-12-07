@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-06T23:50:07.293Z",
+ "generatedAt": "2026-12-07T05:47:16.341Z",
  "items": [
+  {
+   "title": "Fire Emblem: Fortune’s Weave Free Update (Version 1.2.0) And Expansion Pass ’Wave 2’ DLC Out Next Week",
+   "url": "https://www.nintendolife.com/news/2026/12/fire-emblem-fortunes-weave-free-update-version-1-2-0-and-expansion-pass-wave-2-dlc-out-next-week",
+   "date": "2026-12-07T04:00:00.000Z",
+   "text": "Here's everything on the way. In October, Nintendo lifted the lid on an Expansion Pass for its new Switch 2 tactical RPG, Fire Emblem: Fortune's Weave . Read the full article on nintendolife",
+   "source": "Nintendo Life",
+   "platform": "Nintendo",
+   "topic": "news"
+  },
+  {
+   "title": "Co-op card game Arkham Horror is getting a digital edition that 'fully implements the award-winning tabletop game, card for card and ruling for ruling'",
+   "url": "https://www.pcgamer.com/games/card-games/co-op-card-game-arkham-horror-is-getting-a-digital-edition-that-fully-implements-the-award-winning-tabletop-game-card-for-card-and-ruling-for-ruling/",
+   "date": "2026-12-07T01:41:42.000Z",
+   "text": "Yep, you can play it solo too.",
+   "source": "PC Gamer",
+   "platform": "PC",
+   "topic": "news"
+  },
   {
    "title": "Bethesda flew an Elder Scrolls fan with cancer out to play an early Sentinel build: 'Every question I asked about what I wanted, was already planned to be in it or in it'",
    "url": "https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/",
@@ -578,15 +596,6 @@
    "topic": "news"
   },
   {
-   "title": "PUBG creator's studio quietly filed for bankruptcy and ceased operations in August",
-   "url": "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/",
-   "date": "2026-12-04T22:13:26.000Z",
-   "text": "A government filing says PlayerUnknown Productions had been looking for new financial backers since early 2025, but had come up empty.",
-   "source": "PC Gamer",
-   "platform": "PC",
-   "topic": "news"
-  },
-  {
    "title": "Nintendo planned to support state-sponsored gambling with online-enabled NES games",
    "url": "https://www.gamesradar.com/games/nintendo-planned-to-support-state-sponsored-gambling-with-online-enabled-nes-games-that-let-you-do-lottery-drawings-at-usd1-a-pop/",
    "date": "2026-12-04T21:51:49.000Z",
@@ -1010,15 +1019,6 @@
    "topic": "news"
   },
   {
-   "title": "Four Zelda Books \"Inspired By The Live-Action Film\" Have Surfaced Online",
-   "url": "https://www.nintendolife.com/news/2026/12/four-zelda-books-inspired-by-the-live-action-film-have-surfaced-online",
-   "date": "2026-12-04T00:55:00.000Z",
-   "text": "Including a \"Little Golden Book\". The Legend of Zelda movie will arrive in cinemas next April, and ahead of this, a range of books \"inspired by the live-action film\" have been listed online.",
-   "source": "Nintendo Life",
-   "platform": "Nintendo",
-   "topic": "news"
-  },
-  {
    "title": "One of the prettiest and deepest retro RPGs in recent years, Roadwarden, is getting a spiritual sequel",
    "url": "https://www.eurogamer.net/roadwarden-spiritual-sequel-roadless-fantasy-rpg",
    "date": "2026-12-03T22:00:00.000Z",
@@ -1332,6 +1332,17 @@
   },
   {
    "store": "Steam",
+   "title": "Grand Theft Auto V Enhanced",
+   "pct": 56,
+   "old": 44.99,
+   "price": 19.79,
+   "currency": "EUR",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+   "url": "https://store.steampowered.com/app/3240220/",
+   "ends": "2026-12-07T18:00:00.000Z"
+  },
+  {
+   "store": "Steam",
    "title": "Queen's Domain",
    "pct": 20,
    "old": 19.49,
@@ -1354,25 +1365,14 @@
   },
   {
    "store": "Steam",
-   "title": "Grand Theft Auto V Enhanced",
-   "pct": 56,
-   "old": 44.99,
-   "price": 19.79,
+   "title": "Resident Evil Requiem",
+   "pct": 43,
+   "old": 69.99,
+   "price": 39.89,
    "currency": "EUR",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
-   "url": "https://store.steampowered.com/app/3240220/",
-   "ends": "2026-12-07T18:00:00.000Z"
-  },
-  {
-   "store": "Steam",
-   "title": "Dirt Town",
-   "pct": 20,
-   "old": 24.49,
-   "price": 19.59,
-   "currency": "EUR",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
-   "url": "https://store.steampowered.com/app/5275590/",
-   "ends": "2026-12-18T18:00:35.000Z"
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
+   "url": "https://store.steampowered.com/app/3764200/",
+   "ends": "2026-12-17T18:00:00.000Z"
   },
   {
    "store": "Steam",
@@ -1398,17 +1398,6 @@
   },
   {
    "store": "Steam",
-   "title": "SILENT HILL f",
-   "pct": 72,
-   "old": 69.99,
-   "price": 19.59,
-   "currency": "EUR",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/7e5d923ac622bd1775ebc9b5d4b5b0a24bf5ed40/header.jpg?t=1770169624",
-   "url": "https://store.steampowered.com/app/2947440/",
-   "ends": "2026-12-09T18:00:00.000Z"
-  },
-  {
-   "store": "Steam",
    "title": "Cyberpunk 2077: Phantom Liberty",
    "pct": 40,
    "old": 29.99,
@@ -1417,6 +1406,17 @@
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138330/bdbeea292270b8cd9dde1f2044a411624db58657/header.jpg?t=1794474915",
    "url": "https://store.steampowered.com/app/2138330/",
    "ends": "2026-12-11T01:00:00.000Z"
+  },
+  {
+   "store": "Steam",
+   "title": "Dirt Town",
+   "pct": 20,
+   "old": 24.49,
+   "price": 19.59,
+   "currency": "EUR",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
+   "url": "https://store.steampowered.com/app/5275590/",
+   "ends": "2026-12-18T18:00:35.000Z"
   }
  ],
  "epic": {
