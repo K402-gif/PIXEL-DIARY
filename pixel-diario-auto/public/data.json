@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T22:25:52.416Z",
+ "generatedAt": "2026-12-25T04:16:12.516Z",
  "items": [
   {
    "title": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
@@ -1310,17 +1310,6 @@
  "steam": [
   {
    "store": "Steam",
-   "title": "Red Dead Redemption 2",
-   "pct": 75,
-   "old": 59.99,
-   "price": 14.99,
-   "currency": "EUR",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
-   "url": "https://store.steampowered.com/app/1174180/",
-   "ends": "2027-01-04T18:00:00.000Z"
-  },
-  {
-   "store": "Steam",
    "title": "Baldur's Gate 3",
    "pct": 35,
    "old": 59.99,
@@ -1328,6 +1317,17 @@
    "currency": "EUR",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
    "url": "https://store.steampowered.com/app/1086940/",
+   "ends": "2027-01-04T18:00:00.000Z"
+  },
+  {
+   "store": "Steam",
+   "title": "Red Dead Redemption 2",
+   "pct": 75,
+   "old": 59.99,
+   "price": 14.99,
+   "currency": "EUR",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
+   "url": "https://store.steampowered.com/app/1174180/",
    "ends": "2027-01-04T18:00:00.000Z"
   },
   {
@@ -1343,24 +1343,13 @@
   },
   {
    "store": "Steam",
-   "title": "ELDEN RING",
-   "pct": 35,
-   "old": 59.99,
-   "price": 38.99,
+   "title": "Resident Evil Requiem",
+   "pct": 43,
+   "old": 69.99,
+   "price": 39.89,
    "currency": "EUR",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
-   "url": "https://store.steampowered.com/app/1245620/",
-   "ends": "2027-01-04T18:00:00.000Z"
-  },
-  {
-   "store": "Steam",
-   "title": "Bodycam",
-   "pct": 25,
-   "old": 33.32,
-   "price": 24.99,
-   "currency": "EUR",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
-   "url": "https://store.steampowered.com/app/2406770/",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1798076642",
+   "url": "https://store.steampowered.com/app/3764200/",
    "ends": "2027-01-04T18:00:00.000Z"
   },
   {
@@ -1376,6 +1365,17 @@
   },
   {
    "store": "Steam",
+   "title": "ELDEN RING",
+   "pct": 35,
+   "old": 59.99,
+   "price": 38.99,
+   "currency": "EUR",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+   "url": "https://store.steampowered.com/app/1245620/",
+   "ends": "2027-01-04T18:00:00.000Z"
+  },
+  {
+   "store": "Steam",
    "title": "Queen's Domain",
    "pct": 20,
    "old": 19.49,
@@ -1387,28 +1387,6 @@
   },
   {
    "store": "Steam",
-   "title": "Resident Evil Requiem",
-   "pct": 43,
-   "old": 69.99,
-   "price": 39.89,
-   "currency": "EUR",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1798076642",
-   "url": "https://store.steampowered.com/app/3764200/",
-   "ends": "2027-01-04T18:00:00.000Z"
-  },
-  {
-   "store": "Steam",
-   "title": "Sekiro™: Shadows Die Twice - GOTY Edition",
-   "pct": 50,
-   "old": 59.99,
-   "price": 29.99,
-   "currency": "EUR",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
-   "url": "https://store.steampowered.com/app/814380/",
-   "ends": "2027-01-04T18:00:00.000Z"
-  },
-  {
-   "store": "Steam",
    "title": "Hollow Knight: Silksong",
    "pct": 25,
    "old": 19.5,
@@ -1416,6 +1394,28 @@
    "currency": "EUR",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
    "url": "https://store.steampowered.com/app/1030300/",
+   "ends": "2027-01-04T18:00:00.000Z"
+  },
+  {
+   "store": "Steam",
+   "title": "Dressmaker",
+   "pct": 20,
+   "old": 15.47,
+   "price": 12.37,
+   "currency": "EUR",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/f1cd08127872e60e4c47a4bc3e40d682d94741bf/header.jpg?t=1797584132",
+   "url": "https://store.steampowered.com/app/4019220/",
+   "ends": "2027-01-04T18:00:00.000Z"
+  },
+  {
+   "store": "Steam",
+   "title": "Football Manager 27",
+   "pct": 20,
+   "old": 59.99,
+   "price": 47.99,
+   "currency": "EUR",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530370/32b41d18ffaac3d2e1dc1a9c3915538db0ba3fca/header.jpg?t=1796173149",
+   "url": "https://store.steampowered.com/app/4530370/",
    "ends": "2027-01-04T18:00:00.000Z"
   }
  ],
