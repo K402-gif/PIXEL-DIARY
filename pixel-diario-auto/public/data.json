@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T23:03:09.073Z",
+ "generatedAt": "2027-01-01T04:59:13.982Z",
  "items": [
   {
    "title": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown",
@@ -65,19 +65,19 @@
    "topic": "news"
   },
   {
-   "title": "Procedural Generation: The curous case of the detective game boom",
-   "url": "https://www.gamesradar.com/games/procedural-generation-the-curous-case-of-the-detective-game-boom/",
+   "title": "Doom's John Romero: \"Our goal was to just destroy the previous game we made\"",
+   "url": "https://www.gamesradar.com/games/fps/quote-of-the-day-from-john-romero-our-goal-was-to-just-destroy-the-previous-game-we-made/",
    "date": "2026-12-31T18:00:00.000Z",
-   "text": "From Her Story to Obra Dinn, it's elementary",
+   "text": "\"We didn't think we couldn't do any better than Doom\"",
    "source": "GamesRadar",
    "platform": "General",
    "topic": "news"
   },
   {
-   "title": "Doom's John Romero: \"Our goal was to just destroy the previous game we made\"",
-   "url": "https://www.gamesradar.com/games/fps/quote-of-the-day-from-john-romero-our-goal-was-to-just-destroy-the-previous-game-we-made/",
+   "title": "Procedural Generation: The curous case of the detective game boom",
+   "url": "https://www.gamesradar.com/games/procedural-generation-the-curous-case-of-the-detective-game-boom/",
    "date": "2026-12-31T18:00:00.000Z",
-   "text": "\"We didn't think we couldn't do any better than Doom\"",
+   "text": "From Her Story to Obra Dinn, it's elementary",
    "source": "GamesRadar",
    "platform": "General",
    "topic": "news"
@@ -434,15 +434,6 @@
    "topic": "news"
   },
   {
-   "title": "From GTA to The Witcher, devs explain what the next generation of NPCs will offer us",
-   "url": "https://www.gamesradar.com/games/from-gta-to-the-witcher-devs-explain-what-the-next-generation-of-npcs-will-offer-us-and-how-they-got-here/",
-   "date": "2026-12-30T18:00:00.000Z",
-   "text": "Much of our time in games is spent surrounded by NPCs - but what comes next?",
-   "source": "GamesRadar",
-   "platform": "General",
-   "topic": "news"
-  },
-  {
    "title": "Peter Molyneux: \"One person travelled all the way from Italy to work on Black & White",
    "url": "https://www.gamesradar.com/games/quote-of-the-day-from-peter-molyneux-one-person-travelled-all-the-way-from-italy-to-work-on-black-and-white-he-just-sat-outside-for-two-days-in-the-rain/",
    "date": "2026-12-30T18:00:00.000Z",
@@ -456,6 +447,15 @@
    "url": "https://www.gamesradar.com/games/adventure/making-comics-helped-me-to-set-my-priorities-says-the-dev-behind-my-favorite-gaming-narrative-this-year/",
    "date": "2026-12-30T18:00:00.000Z",
    "text": "Year in Review 2026 | \"To me, story is everything,\" says Perfect Tides: Station to Station creator Meredith Gran",
+   "source": "GamesRadar",
+   "platform": "General",
+   "topic": "news"
+  },
+  {
+   "title": "From GTA to The Witcher, devs explain what the next generation of NPCs will offer us",
+   "url": "https://www.gamesradar.com/games/from-gta-to-the-witcher-devs-explain-what-the-next-generation-of-npcs-will-offer-us-and-how-they-got-here/",
+   "date": "2026-12-30T18:00:00.000Z",
+   "text": "Much of our time in games is spent surrounded by NPCs - but what comes next?",
    "source": "GamesRadar",
    "platform": "General",
    "topic": "news"
@@ -1343,6 +1343,39 @@
   },
   {
    "store": "Steam",
+   "title": "Resident Evil Requiem",
+   "pct": 43,
+   "old": 69.99,
+   "price": 39.89,
+   "currency": "EUR",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1798076642",
+   "url": "https://store.steampowered.com/app/3764200/",
+   "ends": "2027-01-04T18:00:00.000Z"
+  },
+  {
+   "store": "Steam",
+   "title": "Grand Theft Auto V Enhanced",
+   "pct": 50,
+   "old": 29.99,
+   "price": 14.99,
+   "currency": "EUR",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+   "url": "https://store.steampowered.com/app/3240220/",
+   "ends": "2027-01-04T18:00:00.000Z"
+  },
+  {
+   "store": "Steam",
+   "title": "Grand Theft Auto V Enhanced",
+   "pct": 50,
+   "old": 29.99,
+   "price": 14.99,
+   "currency": "EUR",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+   "url": "https://store.steampowered.com/app/3240220/",
+   "ends": "2027-01-04T18:00:00.000Z"
+  },
+  {
+   "store": "Steam",
    "title": "ELDEN RING",
    "pct": 35,
    "old": 59.99,
@@ -1350,28 +1383,6 @@
    "currency": "EUR",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
    "url": "https://store.steampowered.com/app/1245620/",
-   "ends": "2027-01-04T18:00:00.000Z"
-  },
-  {
-   "store": "Steam",
-   "title": "Grand Theft Auto V Enhanced",
-   "pct": 50,
-   "old": 29.99,
-   "price": 14.99,
-   "currency": "EUR",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
-   "url": "https://store.steampowered.com/app/3240220/",
-   "ends": "2027-01-04T18:00:00.000Z"
-  },
-  {
-   "store": "Steam",
-   "title": "Grand Theft Auto V Enhanced",
-   "pct": 50,
-   "old": 29.99,
-   "price": 14.99,
-   "currency": "EUR",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
-   "url": "https://store.steampowered.com/app/3240220/",
    "ends": "2027-01-04T18:00:00.000Z"
   },
   {
@@ -1387,28 +1398,6 @@
   },
   {
    "store": "Steam",
-   "title": "Forza Horizon 6",
-   "pct": 25,
-   "old": 69.99,
-   "price": 52.49,
-   "currency": "EUR",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/27abb1584a118d50d0e3950fd48d557c51981db7/header.jpg?t=1797379308",
-   "url": "https://store.steampowered.com/app/2483190/",
-   "ends": "2027-01-04T18:00:00.000Z"
-  },
-  {
-   "store": "Steam",
-   "title": "Crimson Desert Enhanced",
-   "pct": 20,
-   "old": 69.99,
-   "price": 55.99,
-   "currency": "EUR",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg?t=1798107232",
-   "url": "https://store.steampowered.com/app/3321460/",
-   "ends": "2027-01-04T18:00:00.000Z"
-  },
-  {
-   "store": "Steam",
    "title": "Sekiro™: Shadows Die Twice - GOTY Edition",
    "pct": 50,
    "old": 59.99,
@@ -1416,6 +1405,17 @@
    "currency": "EUR",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
    "url": "https://store.steampowered.com/app/814380/",
+   "ends": "2027-01-04T18:00:00.000Z"
+  },
+  {
+   "store": "Steam",
+   "title": "Schedule I",
+   "pct": 40,
+   "old": 19.5,
+   "price": 11.7,
+   "currency": "EUR",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164500/header.jpg?t=1798107365",
+   "url": "https://store.steampowered.com/app/3164500/",
    "ends": "2027-01-04T18:00:00.000Z"
   }
  ],
